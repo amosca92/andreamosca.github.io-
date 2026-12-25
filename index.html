@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Andrea Mosca </title>
   <meta name="description" content="Andrea Mosca — Research Fellow at the University of Bari Aldo Moro. Political Economy, Gender Violence, Behavioural Economics, Sports Economics.">
-  <link rel="stylesheet" href="style.css?v=20261114-badges-right">
+  <link rel="stylesheet" href="style.css?v=20261225-news">
 </head>
 <body>
 
@@ -62,6 +62,40 @@
       </div>
       <img src="WhatsApp Image 2026-04-01 at 13.03.10.jpeg" alt="Andrea Mosca" class="home-photo">
     </div>
+
+    <aside id="upcoming" aria-label="Upcoming events" hidden>
+      <div class="headline">
+        <span class="news-tag">News</span>
+        <button class="news-trigger" type="button" aria-controls="news-info" aria-expanded="false">
+          <time></time>
+          <span class="headline-title" aria-live="polite" aria-atomic="true"></span>
+          <svg class="caret" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg>
+        </button>
+        <div class="news-ctrl">
+          <button type="button" aria-label="Previous event" id="prev-event">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg>
+          </button>
+          <span class="counter" aria-hidden="true"></span>
+          <button type="button" aria-label="Next event" id="next-event">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="news-info" hidden>
+        <div data-event="Winter School · Alba di Canazei" data-when="2027-01-13" hidden>
+          <p>20th Winter School on Inequality and Social Welfare Theory</p>
+          <p class="session-at">Wednesday, 13 January · 18:20–19:05 CET · Room B</p>
+          <p><i>Female Political Representation and Income Inequality</i></p>
+          <a href="https://dse.univr.it/it/index.php/program-mainmenu-101.html" target="_blank" rel="noopener noreferrer">Winter School programme ↗</a>
+        </div>
+        <div data-event="22nd SIDE Annual Conference · Siena" data-when="2027-01-27" hidden>
+          <p>Italian Society of Law and Economics · University of Siena</p>
+          <p class="session-at">Wednesday, 27 January · 15:00–16:30 CET · Session A4</p>
+          <p>Constitutional Law and Economics, Public Choice, Public Finance and Tax Law</p>
+          <a href="https://www.side-isle.it/conference/2026/program" target="_blank" rel="noopener noreferrer">Conference programme ↗</a>
+        </div>
+      </div>
+    </aside>
   </section>
 
   <!-- ══ PUBLICATIONS ══ -->
@@ -793,6 +827,72 @@ document.getElementById('hamburger').addEventListener('click', function() {
   document.getElementById('sidebar').classList.toggle('open');
 });
 
+function initNews() {
+  const box = document.getElementById('upcoming');
+  const panel = document.getElementById('news-info');
+  const trigger = box.querySelector('.news-trigger');
+  const date = trigger.querySelector('time');
+  const displayDate = new Intl.DateTimeFormat('en-GB', {
+    day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC'
+  });
+  // Compare ISO calendar dates in Italy, regardless of the visitor's time zone.
+  const today = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Rome' }).format(new Date());
+  const events = Array.from(panel.children)
+    .filter(item => item.dataset.when >= today)
+    .sort((a, b) => a.dataset.when.localeCompare(b.dataset.when));
+  if (!events.length) return;
+
+  let index = 0;
+  function show(position) {
+    index = (position + events.length) % events.length;
+    events.forEach((item, i) => { item.hidden = i !== index; });
+    const { when, event } = events[index].dataset;
+    date.dateTime = when;
+    date.textContent = displayDate.format(new Date(when));
+    trigger.querySelector('.headline-title').textContent = event;
+    box.querySelector('.counter').textContent = (index + 1) + ' / ' + events.length;
+  }
+  function expand(open) {
+    trigger.setAttribute('aria-expanded', String(open));
+    panel.hidden = !open;
+  }
+
+  show(0);
+  box.querySelector('.news-ctrl').hidden = events.length < 2;
+  box.hidden = false;
+  trigger.addEventListener('click', () => expand(panel.hidden));
+  document.getElementById('prev-event').addEventListener('click', () => show(index - 1));
+  document.getElementById('next-event').addEventListener('click', () => show(index + 1));
+  box.addEventListener('keydown', e => {
+    if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    if (e.key === 'Escape') {
+      expand(false);
+      trigger.focus();
+    } else if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+      e.preventDefault();
+      if (panel.contains(document.activeElement)) trigger.focus();
+      show(index + (e.key === 'ArrowRight' ? 1 : -1));
+    }
+  });
+
+  let start;
+  box.addEventListener('touchstart', e => {
+    start = e.touches.length === 1 ? e.touches[0] : null;
+  }, { passive: true });
+  box.addEventListener('touchcancel', () => { start = null; });
+  box.addEventListener('touchend', e => {
+    if (!start || events.length < 2) return;
+    const end = e.changedTouches[0];
+    const dx = end.clientX - start.clientX;
+    const dy = end.clientY - start.clientY;
+    start = null;
+    if (Math.abs(dx) > 50 && Math.abs(dx) > 1.5 * Math.abs(dy)) {
+      if (e.cancelable) e.preventDefault();
+      show(index + (dx < 0 ? 1 : -1));
+    }
+  }, { passive: false });
+}
+
 const hash = location.hash.replace('#','');
 if (hash === 'working' || hash === 'working-anchor') {
   goResearchSection('working-anchor', 'nav-working', 'working');
@@ -805,6 +905,7 @@ if (hash === 'working' || hash === 'working-anchor') {
 } else if (pages.includes(hash)) {
   go(hash);
 }
+initNews();
 </script>
 </body>
 </html>
