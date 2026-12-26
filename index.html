@@ -4,23 +4,24 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Andrea Mosca · Economist</title>
-  <meta name="description" content="Andrea Mosca, economist at the University of Bari Aldo Moro. Research on political economy, public economics and gender-based violence.">
+  <meta name="description" data-it-content="Andrea Mosca, economista all’Università degli Studi di Bari Aldo Moro. Economia politica, economia pubblica e violenza di genere." content="Andrea Mosca, economist at the University of Bari Aldo Moro. Research on political economy, public economics and gender-based violence.">
+  <meta name="theme-color" content="#073f43">
   <link rel="canonical" href="https://andreamosca.eu/">
-  <link rel="icon" type="image/png" sizes="64x64" href="am.png">
-  <link rel="icon" type="image/svg+xml" href="am.svg">
+  <link rel="icon" type="image/png" sizes="64x64" href="am.png?v=petrolio">
+  <link rel="icon" type="image/svg+xml" href="am.svg?v=petrolio">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://andreamosca.eu/">
   <meta property="og:title" content="Andrea Mosca · Economist">
   <meta property="og:description" content="Andrea Mosca, economist at the University of Bari Aldo Moro. Research on political economy, public economics and gender-based violence.">
-  <meta property="og:image" content="https://andreamosca.eu/andrea-mosca.png">
+  <meta property="og:image" content="https://andreamosca.eu/andrea-mosca.png?v=petrolio">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Andrea Mosca · Economist · University of Bari Aldo Moro">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Andrea Mosca · Economist">
   <meta name="twitter:description" content="Andrea Mosca, economist at the University of Bari Aldo Moro. Research on political economy, public economics and gender-based violence.">
-  <meta name="twitter:image" content="https://andreamosca.eu/andrea-mosca.png">
-  <link rel="stylesheet" href="style.css?v=20261226-research">
+  <meta name="twitter:image" content="https://andreamosca.eu/andrea-mosca.png?v=petrolio">
+  <link rel="stylesheet" href="style.css?v=20261226-bilingue">
 </head>
 <body>
 
@@ -28,48 +29,73 @@
   <span></span><span></span><span></span>
 </button>
 
-<nav id="sidebar" aria-label="Main">
+<nav id="sidebar" aria-label="Main" data-it-aria-label="Menu principale">
   <a href="#home" class="nav-name">Andrea Mosca</a>
-  <div class="nav-role">Economist</div>
+  <div class="nav-role" data-it="Economista">Economist</div>
   <ul>
     <li><a href="#home" id="nav-home" class="active">Home</a></li>
-    <li><a href="#publications" id="nav-publications">Publications</a></li>
+    <li><a href="#publications" id="nav-publications" data-it="Pubblicazioni">Publications</a></li>
     <li>
-      <a href="#research" id="nav-research">Research</a>
-      <a href="#working" id="nav-working" class="sub">Working papers</a>
-      <a href="#work-in-progress" id="nav-wip" class="sub">Work in progress</a>
+      <a href="#research" id="nav-research" data-it="Ricerca">Research</a>
+      <a href="#working" id="nav-working" class="sub" data-it="Working paper">Working papers</a>
+      <a href="#work-in-progress" id="nav-wip" class="sub" data-it="Lavori in corso">Work in progress</a>
     </li>
-    <li><a href="#teaching" id="nav-teaching">Teaching</a></li>
-    <li><a href="#contacts" id="nav-contacts">Contacts</a></li>
+    <li><a href="#teaching" id="nav-teaching" data-it="Didattica">Teaching</a></li>
+    <li><a href="#contacts" id="nav-contacts" data-it="Contatti">Contacts</a></li>
   </ul>
-  <div class="nav-bottom">University of Bari Aldo Moro<br>Dept. of Economics &amp; Finance</div>
+  <div class="language-switch" role="group" aria-label="Language" data-it-aria-label="Lingua">
+    <button type="button" lang="it" aria-label="Italiano" aria-pressed="false" data-language="it">IT</button>
+    <button type="button" lang="en" aria-label="English" aria-pressed="true" data-language="en">EN</button>
+  </div>
+  <div class="nav-bottom"><span data-it="Università di Bari Aldo Moro">University of Bari Aldo Moro</span><br><span data-it="Dip. di Economia e Finanza">Dept. of Economics &amp; Finance</span></div>
 </nav>
 
 <main>
+  <div class="language-switch" role="group" aria-label="Language" data-it-aria-label="Lingua">
+    <button type="button" lang="it" aria-label="Italiano" aria-pressed="false" data-language="it">IT</button>
+    <button type="button" lang="en" aria-label="English" aria-pressed="true" data-language="en">EN</button>
+  </div>
 
   <!-- ══ HOME ══ -->
   <section class="page active" id="page-home">
     <div class="home-grid">
       <div>
         <h1>Andrea Mosca</h1>
-        <p>
-          Welcome. I am a Research Fellow <em>(contratto di ricerca)</em> at the
-          <a href="https://www.uniba.it/it/ricerca/dipartimenti/dse" target="_blank">Department of Economics and Finance</a>
-          of the <a href="https://www.uniba.it/it/" target="_blank">University of Bari Aldo Moro</a>. Previously, I was a Post Doctoral Researcher at the
-          <a href="https://dse.unibg.it/en" target="_blank">Department of Economics</a>
-          at the <a href="https://en.unibg.it/" target="_blank">University of Bergamo</a>.
-        </p>
-        <p>
-         I am an applied economist working on political economy, public economics, and gender-based violence.
-         I use administrative and individual-level data, combined with quasi-experimental methods, to study
-         institutions, public policies, and social outcomes.
-
-
-        </p>
-        <p>
-          Feel free to <a href="#contacts">get in touch</a> for
-          questions, comments or potential collaborations.
-        </p>
+        <div class="home-bio">
+          <div lang="en">
+            <p>
+              Welcome. I am a Research Fellow <em lang="it">(contratto di ricerca)</em> at the
+              <a href="https://www.uniba.it/it/ricerca/dipartimenti/dse" target="_blank">Department of Economics and Finance</a>
+              of the <a href="https://www.uniba.it/it/" target="_blank">University of Bari Aldo Moro</a>. Previously, I was a Post Doctoral Researcher at the
+              <a href="https://dse.unibg.it/en" target="_blank">Department of Economics</a>
+              at the <a href="https://en.unibg.it/" target="_blank">University of Bergamo</a>.
+            </p>
+            <p>
+             I am an applied economist working on political economy, public economics, and gender-based violence.
+             I use administrative and individual-level data, combined with quasi-experimental methods, to study
+             institutions, public policies, and social outcomes.
+            </p>
+            <p>
+              Feel free to <a href="#contacts">get in touch</a> for
+              questions, comments or potential collaborations.
+            </p>
+          </div>
+          <div lang="it">
+            <p>
+              Sono titolare di un contratto di ricerca al
+              <a href="https://www.uniba.it/it/ricerca/dipartimenti/dse" target="_blank">Dipartimento di Economia e Finanza</a>
+              dell’<a href="https://www.uniba.it/it/" target="_blank">Università di Bari Aldo Moro</a>.
+              Sono stato assegnista di ricerca al
+              <a href="https://dse.unibg.it/en" target="_blank">Dipartimento di Scienze Economiche</a>
+              dell’<a href="https://en.unibg.it/" target="_blank">Università di Bergamo</a>.
+            </p>
+            <p>
+              Mi occupo di economia applicata, in particolare di economia politica, economia pubblica e violenza di genere.
+              Uso dati amministrativi e individuali e metodi quasi sperimentali per studiare le istituzioni, le politiche pubbliche e i loro effetti sociali.
+            </p>
+            <p>Per domande, commenti o proposte di collaborazione puoi <a href="#contacts">contattarmi</a>.</p>
+          </div>
+        </div>
         <div class="links-row">
           <a class="ext-link" href="https://scholar.google.com/citations?user=EOe9By8AAAAJ&hl=en" target="_blank">Google Scholar</a>
           <a class="ext-link" href="https://drive.google.com/file/d/1Lh_DwLGSs20EGjxqEp0UE5EedWyr7Ozu/view?usp=sharing" target="_blank">Curriculum Vitae</a>
@@ -79,17 +105,17 @@
     </div>
 
     <div class="interests" role="group" aria-labelledby="interest-label">
-      <span id="interest-label">Research interests</span>
+      <span id="interest-label" data-it="Interessi di ricerca">Research interests</span>
       <div class="topic-links">
-        <a href="#topic/political-economy">Political Economy</a>
-        <a href="#topic/public-economics">Public Economics</a>
-        <a href="#topic/gender-based-violence">Gender-based Violence</a>
+        <a href="#topic/political-economy" data-it="Economia politica">Political Economy</a>
+        <a href="#topic/public-economics" data-it="Economia pubblica">Public Economics</a>
+        <a href="#topic/gender-based-violence" data-it="Violenza di genere">Gender-based Violence</a>
       </div>
     </div>
 
-    <aside id="upcoming" aria-label="Upcoming events" hidden>
+    <aside id="upcoming" aria-label="Upcoming events" data-it-aria-label="Prossimi appuntamenti" hidden>
       <div class="headline">
-        <span class="news-tag">News</span>
+        <span class="news-tag" data-it="Novità">News</span>
         <button class="news-trigger" type="button" aria-controls="news-info" aria-expanded="false">
           <time></time>
           <span class="headline-title" aria-live="polite" aria-atomic="true"></span>
@@ -99,34 +125,34 @@
           <button type="button" aria-label="Pause news rotation" id="toggle-rotation">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5v14M15 5v14"/></svg>
           </button>
-          <button type="button" aria-label="Previous event" id="prev-event">
+          <button type="button" aria-label="Previous event" data-it-aria-label="Evento precedente" id="prev-event">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg>
           </button>
           <span class="counter" aria-hidden="true"></span>
-          <button type="button" aria-label="Next event" id="next-event">
+          <button type="button" aria-label="Next event" data-it-aria-label="Evento successivo" id="next-event">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
           </button>
         </div>
       </div>
       <div id="news-info" hidden>
         <div data-event="Winter School · Alba di Canazei" data-when="2027-01-13" hidden>
-          <p>20th Winter School on Inequality and Social Welfare Theory</p>
-          <p class="session-at">Wednesday, 13 January · 18:20–19:05 CET · Room B</p>
-          <p><i>Female Political Representation and Income Inequality</i></p>
-          <a href="https://dse.univr.it/it/index.php/program-mainmenu-101.html" target="_blank" rel="noopener noreferrer">Winter School programme ↗</a>
+          <p translate="no">20th Winter School on Inequality and Social Welfare Theory</p>
+          <p class="session-at" data-it="Mercoledì 13 gennaio · 18:20–19:05 CET · Aula B">Wednesday, 13 January · 18:20–19:05 CET · Room B</p>
+          <p><i translate="no">Female Political Representation and Income Inequality</i></p>
+          <a href="https://dse.univr.it/it/index.php/program-mainmenu-101.html" target="_blank" rel="noopener noreferrer" data-it="Programma della Winter School ↗">Winter School programme ↗</a>
         </div>
         <div data-event="22nd SIDE Annual Conference · Siena" data-when="2027-01-27" hidden>
           <p>Italian Society of Law and Economics · University of Siena</p>
-          <p class="session-at">Wednesday, 27 January · 15:00–16:30 CET · Session A4</p>
-          <p>Constitutional Law and Economics, Public Choice, Public Finance and Tax Law</p>
-          <a href="https://www.side-isle.it/conference/2026/program" target="_blank" rel="noopener noreferrer">Conference programme ↗</a>
+          <p class="session-at" data-it="Mercoledì 27 gennaio · 15:00–16:30 CET · Sessione A4">Wednesday, 27 January · 15:00–16:30 CET · Session A4</p>
+          <p translate="no">Constitutional Law and Economics, Public Choice, Public Finance and Tax Law</p>
+          <a href="https://www.side-isle.it/conference/2026/program" target="_blank" rel="noopener noreferrer" data-it="Programma della conferenza ↗">Conference programme ↗</a>
         </div>
-        <div data-event="Invited seminar · Catanzaro" data-when="2027-04-14" hidden>
+        <div data-event="Invited seminar · Catanzaro" data-event-it="Seminario su invito · Catanzaro" data-when="2027-04-14" hidden>
           <p>Università Magna Græcia di Catanzaro · DiGES</p>
-          <p class="session-at">Wednesday, 14 April · 14:30–16:30 CEST</p>
-          <p>Invited by <a href="https://zachporreca.github.io/" target="_blank" rel="noopener noreferrer">Zach Porreca</a> for the
-            <a lang="it" href="https://zachporreca.github.io/ciclo_seminari/" target="_blank" rel="noopener noreferrer">Ciclo di Seminari su Criminalità, Diritto ed Economia 2026–2027</a>.</p>
-          <a href="https://zachporreca.github.io/files/expanded_econ_of_crime_seminar_series_poster.pdf" target="_blank" rel="noopener noreferrer">Seminar programme (PDF) ↗</a>
+          <p class="session-at" data-it="Mercoledì 14 aprile · 14:30–16:30 CEST">Wednesday, 14 April · 14:30–16:30 CEST</p>
+          <p><span data-it="Su invito di ">Invited by </span><a href="https://zachporreca.github.io/" target="_blank" rel="noopener noreferrer">Zach Porreca</a><span data-it=" nell’ambito del "> for the
+            </span><a lang="it" href="https://zachporreca.github.io/ciclo_seminari/" target="_blank" rel="noopener noreferrer">Ciclo di Seminari su Criminalità, Diritto ed Economia 2026–2027</a>.</p>
+          <a href="https://zachporreca.github.io/files/expanded_econ_of_crime_seminar_series_poster.pdf" target="_blank" rel="noopener noreferrer" data-it="Programma del seminario (PDF) ↗">Seminar programme (PDF) ↗</a>
         </div>
       </div>
     </aside>
@@ -134,24 +160,24 @@
 
   <!-- ══ PUBLICATIONS ══ -->
   <section class="page" id="page-publications">
-    <h1>Publications</h1>
+    <h1 data-it="Pubblicazioni">Publications</h1>
 
-    <h2>Selected Publications</h2>
+    <h2 data-it="Pubblicazioni selezionate">Selected Publications</h2>
 
     <!-- Forthcoming: Women at the Helm -->
     <div class="pub-item" id="work-women-at-the-helm" data-topics="political-economy public-economics">
       <div class="pub-title-row">
-        <a class="pub-title" href="#paper/women-at-the-helm">Women at the Helm: Female Mayors and Environmental Public Finance</a>
-        <span class="badge badge-forth">Forthcoming</span>
+        <a class="pub-title" translate="no" href="#paper/women-at-the-helm">Women at the Helm: Female Mayors and Environmental Public Finance</a>
+        <span class="badge badge-forth" data-it="In corso di stampa">Forthcoming</span>
       </div>
-      <div class="pub-meta"><em>Journal of Economic Studies</em>, forthcoming</div>
+      <div class="pub-meta"><em>Journal of Economic Studies</em><span data-it=", in corso di stampa">, forthcoming</span></div>
       <div class="paper-actions">
         <button class="toggle-btn" type="button" aria-expanded="false" aria-controls="abstract-women-at-the-helm">
         <span class="toggle-arrow" aria-hidden="true">&#9658;</span> Abstract
       </button>
       </div>
       <div class="pub-expandable" id="abstract-women-at-the-helm">
-        <p class="abstract">
+        <p class="abstract" data-it="Il lavoro analizza gli effetti di breve periodo dell’elezione di una sindaca sulla riscossione dei tributi nei comuni italiani. Abbiniamo i risultati delle elezioni comunali del 2013–2018 ai dati di bilancio del primo anno solare interamente successivo alle elezioni. Con un disegno di regressione discontinua di tipo sharp confrontiamo vittorie e sconfitte di stretta misura delle candidate nelle elezioni in cui i primi due classificati al turno decisivo sono una donna e un uomo. Il campione comune comprende 1.331 elezioni, di cui 623 rientrano nella finestra di stima principale. Le stime includono effetti fissi di provincia e di anno elettorale, con errori standard raggruppati a livello comunale. Nel primo anno solare successivo all’elezione, la vittoria di una candidata aumenta di 6,699 punti percentuali il tasso di riscossione della tassa sui rifiuti. L’effetto sulla riscossione dell’imposta sugli immobili è statisticamente non significativo. All’aumento del tasso di riscossione della tassa sui rifiuti si accompagnano minori entrate accertate, senza variazioni statisticamente significative degli incassi. Ulteriori analisi indicano una minore spesa corrente per il territorio e l’ambiente. Il risultato sulla tassa sui rifiuti è robusto a diverse finestre di stima, restrizioni sulla dimensione dei comuni e variabili di controllo predeterminate. Il lavoro mette quindi in relazione la rappresentanza politica femminile con la gestione delle entrate che finanziano un servizio ambientale locale, distinguendo le variazioni degli accertamenti da quelle degli incassi.">
           This paper examines the short-term effects of electing a female mayor on local tax collection in Italian municipalities.
           We link municipal elections held in 2013&#8211;2018 to fiscal outcomes in the first full calendar year after the election.
           A sharp regression discontinuity design compares narrow female victories and defeats in elections in which the two leading
@@ -171,21 +197,21 @@
     <!-- Forthcoming: Voting after gendered shocks -->
 <div class="pub-item" id="work-voting-after-gendered-shocks" data-topics="political-economy gender-based-violence">
   <div class="pub-title-row">
-    <a class="pub-title" href="#paper/voting-after-gendered-shocks">Voting After Gendered Shocks: The Impact of Femicides on Electoral Preferences</a>
-    <span class="badge badge-forth">Forthcoming</span>
+    <a class="pub-title" translate="no" href="#paper/voting-after-gendered-shocks">Voting After Gendered Shocks: The Impact of Femicides on Electoral Preferences</a>
+    <span class="badge badge-forth" data-it="In corso di stampa">Forthcoming</span>
   </div>
-  <div class="pub-meta"><em>Public Choice</em>, forthcoming</div>
-  <div class="pub-authors">with <a href="https://sites.google.com/view/pbuonanno/" target="_blank">Buonanno P.</a> and <a href="https://www.pasqualegiacobbe.com/home-page" target="_blank">Giacobbe P.</a></div>
+  <div class="pub-meta"><em>Public Choice</em><span data-it=", in corso di stampa">, forthcoming</span></div>
+  <div class="pub-authors"><span data-it="con">with</span> <a href="https://sites.google.com/view/pbuonanno/" target="_blank">Buonanno P.</a> <span data-it="e">and</span> <a href="https://www.pasqualegiacobbe.com/home-page" target="_blank">Giacobbe P.</a></div>
   <div class="paper-actions">
     <button class="toggle-btn" type="button" aria-expanded="false" aria-controls="abstract-voting-after-gendered-shocks">
-    <span class="toggle-arrow" aria-hidden="true">&#9658;</span> Abstract &amp; presentations
+    <span class="toggle-arrow" aria-hidden="true">&#9658;</span> <span data-it="Abstract e presentazioni">Abstract &amp; presentations</span>
   </button>
     <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6338578" target="_blank" rel="noopener noreferrer" title="Voting After Gendered Shocks: The Impact of Femicides on Electoral Preferences">SSRN <span aria-hidden="true">↗</span></a>
-    <button type="button" class="cite-btn" aria-expanded="false" aria-controls="cite-voting-after-gendered-shocks">Cite</button>
+    <button type="button" class="cite-btn" aria-expanded="false" aria-controls="cite-voting-after-gendered-shocks" data-it="Cita">Cite</button>
   </div>
   <div class="citation" id="cite-voting-after-gendered-shocks" hidden></div>
   <div class="pub-expandable" id="abstract-voting-after-gendered-shocks">
-    <p class="abstract">
+    <p class="abstract" data-it="Stimiamo gli effetti dei femminicidi sul voto e sull’affluenza alle successive elezioni politiche italiane. Abbiniamo un archivio georeferenziato dei femminicidi del 2011–2022 ai risultati comunali delle elezioni politiche del 2013, 2018 e 2022 e sfruttiamo la diversa collocazione temporale del primo femminicidio in ciascun comune. Con stimatori difference-in-differences per trattamenti scaglionati nel tempo, troviamo che la coalizione di centrodestra perde circa 2,2 punti percentuali di voti. Crescono invece il Movimento 5 Stelle (+1,0 punti) e il centrosinistra (+0,5 punti). L’affluenza diminuisce di circa 0,8 punti percentuali, con un calo maggiore tra le donne. L’analisi per nazionalità suggerisce che la penalizzazione elettorale si concentri nei casi in cui la vittima o l’autore sono italiani. Quando l’autore è straniero, l’effetto sul centrodestra è contenuto e statisticamente indistinguibile da zero. I risultati sono coerenti con una risposta di sanzione elettorale e di minore partecipazione a fronte di episodi che rendono evidente la mancata protezione delle vittime. Gli elementi identitari sembrano influenzare l’attribuzione delle responsabilità.">
       We estimate how local femicides affect voting and turnout in subsequent Italian parliamentary elections.
       We merge a geocoded registry of femicides (2011&#8211;2022) with municipality-level results for the national
       elections (2013, 2018, 2022) and exploit staggered exposure to a municipality's first femicide. Using
@@ -199,8 +225,8 @@
       following salient failures of protection, with attribution shaped by identity cues.
     </p>
     <div class="conf-list">
-      <p>Presentations</p>
-      <ul>
+      <p data-it="Presentazioni">Presentations</p>
+      <ul translate="no">
         <li>38th Annual Conference of the Italian Society for Public Economics (SIEP) — University of Modena, Italy, 2026</li>
       </ul>
     </div>
@@ -210,22 +236,22 @@
     <!-- 1. Tax Cuts -->
 <div class="pub-item" id="work-tax-cuts-and-tax-compliance" data-topics="public-economics">
   <div class="pub-title-row">
-    <a class="pub-title" href="#paper/tax-cuts-and-tax-compliance">Tax Cuts and Tax Compliance: Evidence from Grants to Green Municipalities</a>
-    <span class="badge badge-pub">Published</span>
+    <a class="pub-title" translate="no" href="#paper/tax-cuts-and-tax-compliance">Tax Cuts and Tax Compliance: Evidence from Grants to Green Municipalities</a>
+    <span class="badge badge-pub" data-it="Pubblicato">Published</span>
   </div>
   <div class="pub-meta">Fiscal Studies, 2026</div>
-  <div class="pub-authors">with <a href="https://www.pasqualegiacobbe.com/home-page" target="_blank">Giacobbe P.</a>, Ordine P. and Rose G.</div>
+  <div class="pub-authors"><span data-it="con">with</span> <a href="https://www.pasqualegiacobbe.com/home-page" target="_blank">Giacobbe P.</a>, Ordine P. <span data-it="e">and</span> Rose G.</div>
   <div class="paper-actions">
     <button class="toggle-btn" type="button" aria-expanded="false" aria-controls="abstract-tax-cuts-and-tax-compliance">
-    <span class="toggle-arrow" aria-hidden="true">&#9658;</span> Abstract &amp; presentations
+    <span class="toggle-arrow" aria-hidden="true">&#9658;</span> <span data-it="Abstract e presentazioni">Abstract &amp; presentations</span>
   </button>
-    <a href="https://onlinelibrary.wiley.com/doi/10.1111/1475-5890.70026" target="_blank" rel="noopener noreferrer" title="Open access">Published version <span aria-hidden="true">↗</span></a>
+    <a href="https://onlinelibrary.wiley.com/doi/10.1111/1475-5890.70026" target="_blank" rel="noopener noreferrer" title="Open access" data-it-title="Accesso aperto"><span data-it="Versione pubblicata">Published version</span> <span aria-hidden="true">↗</span></a>
     <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4914806" target="_blank" rel="noopener noreferrer" title="Tax Cuts and Tax Compliance: Evidence from Grants to Green Municipalities&amp;nbsp;">SSRN <span aria-hidden="true">↗</span></a>
-    <button type="button" class="cite-btn" aria-expanded="false" aria-controls="cite-tax-cuts-and-tax-compliance">Cite</button>
+    <button type="button" class="cite-btn" aria-expanded="false" aria-controls="cite-tax-cuts-and-tax-compliance" data-it="Cita">Cite</button>
   </div>
   <div class="citation" id="cite-tax-cuts-and-tax-compliance" hidden></div>
   <div class="pub-expandable" id="abstract-tax-cuts-and-tax-compliance">
-    <p class="abstract">
+    <p class="abstract" data-it="Il lavoro esamina se la riduzione di un tributo locale particolarmente visibile ai contribuenti possa favorire l’adempimento fiscale. Per identificare l’effetto sfruttiamo un esperimento quasi naturale in Italia. Dal 2016 una legge regionale prevede una riduzione della tassa sui rifiuti per i residenti nei comuni con un sistema di raccolta efficiente. Utilizziamo i dati dei bilanci comunali, un gruppo di controllo di comuni non trattati selezionati tramite abbinamento e strategie difference-in-differences con trattamento scaglionato nel tempo. In questo specifico contesto istituzionale, nei comuni beneficiari dell’agevolazione il tasso di adempimento fiscale è aumentato rispetto ai comuni di controllo (ATT pari al 6,4%). I test di robustezza e di falsificazione confermano che il risultato riguarda specificamente i versamenti della tassa sui rifiuti e si osserva esclusivamente nei comuni agevolati.">
       This work examines whether a policy-induced reduction in a salient local tax can increase tax compliance.
       To achieve identification, we leverage a quasi-natural experiment occurring in Italy: since 2016, a regional
       law has granted a reduction in the waste tax burden for inhabitants of municipalities with an efficient waste
@@ -236,8 +262,8 @@
       are specific to waste taxation remittances and pertain exclusively to the subsidized municipalities.
     </p>
     <div class="conf-list">
-      <p>Presentations</p>
-      <ul>
+      <p data-it="Presentazioni">Presentations</p>
+      <ul translate="no">
         <li>65th Annual Conference of the Italian Economic Association (SIE) — University of Urbino, Italy, 2024</li>
         <li>51st Annual Meeting of the European Public Choice Society (EPCS) — Vienna University of Economics, Austria, 2024</li>
         <li>35th Annual Conference of the Italian Society for Public Economics (SIEP) — University of Verona, Italy, 2023</li>
@@ -249,22 +275,22 @@
     <!-- 3. Help-Seeking -->
     <div class="pub-item" id="work-help-seeking" data-topics="political-economy gender-based-violence">
       <div class="pub-title-row">
-        <a class="pub-title" href="#paper/help-seeking">Help-Seeking After Gender-Based Violence: The Role of Local Female Political Representation</a>
-        <span class="badge badge-pub">Published</span>
+        <a class="pub-title" translate="no" href="#paper/help-seeking">Help-Seeking After Gender-Based Violence: The Role of Local Female Political Representation</a>
+        <span class="badge badge-pub" data-it="Pubblicato">Published</span>
       </div>
       <div class="pub-meta">European Journal of Political Economy, 2026, p.102832</div>
-      <div class="pub-authors">with <a href="https://www.pasqualegiacobbe.com/home-page" target="_blank">Giacobbe P.</a>, Ordine P. and Rose G.</div>
+      <div class="pub-authors"><span data-it="con">with</span> <a href="https://www.pasqualegiacobbe.com/home-page" target="_blank">Giacobbe P.</a>, Ordine P. <span data-it="e">and</span> Rose G.</div>
       <div class="paper-actions">
         <button class="toggle-btn" type="button" aria-expanded="false" aria-controls="abstract-help-seeking">
-        <span class="toggle-arrow" aria-hidden="true">&#9658;</span> Abstract &amp; presentations
+        <span class="toggle-arrow" aria-hidden="true">&#9658;</span> <span data-it="Abstract e presentazioni">Abstract &amp; presentations</span>
       </button>
-        <a href="https://www.sciencedirect.com/science/article/pii/S0176268026000273" target="_blank" rel="noopener noreferrer" title="Open access">Published version <span aria-hidden="true">↗</span></a>
+        <a href="https://www.sciencedirect.com/science/article/pii/S0176268026000273" target="_blank" rel="noopener noreferrer" title="Open access" data-it-title="Accesso aperto"><span data-it="Versione pubblicata">Published version</span> <span aria-hidden="true">↗</span></a>
         <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5290242" target="_blank" rel="noopener noreferrer" title="Empowering Change: Female Political Representation and Help-Seeking Behavior Among Women Victims of Violence">SSRN <span aria-hidden="true">↗</span></a>
-        <button type="button" class="cite-btn" aria-expanded="false" aria-controls="cite-help-seeking">Cite</button>
+        <button type="button" class="cite-btn" aria-expanded="false" aria-controls="cite-help-seeking" data-it="Cita">Cite</button>
       </div>
       <div class="citation" id="cite-help-seeking" hidden></div>
       <div class="pub-expandable" id="abstract-help-seeking">
-        <p class="abstract">
+        <p class="abstract" data-it="Utilizzando i dati della più ampia rete italiana di centri antiviolenza (CAV), studiamo se una maggiore rappresentanza femminile nella politica locale incida sull’accesso ai servizi formali di sostegno da parte delle donne che hanno subito violenza di genere. Ci concentriamo sull’accesso ai CAV, un passo concreto che può segnare una svolta nel percorso di uscita dalla violenza e che si distingue da forme più informali o esplorative di richiesta di aiuto. Sfruttiamo lo svolgimento delle elezioni in anni diversi e l’introduzione delle quote di genere come esperimento naturale. Per affrontare il problema dell’endogeneità adottiamo una strategia a variabili strumentali di tipo shift-share. Una maggiore rappresentanza politica femminile aumenta significativamente la probabilità che le donne, soprattutto le più giovani e le disoccupate, si rivolgano ai CAV. L’effetto si concentra tra le donne al primo accesso e nei comuni più vicini a un centro. I risultati non dipendono da un aumento della violenza o da variazioni dei finanziamenti ai CAV.">
           Using data from Italy's largest network of anti-violence centers (AVCs), this study investigates whether
           increased female representation in local politics affects women's access to formal support services after
           experiencing gender-based violence. We focus on access to AVCs, as it represents a concrete step and a
@@ -277,8 +303,8 @@
           violence or changes in AVC funding.
         </p>
         <div class="conf-list">
-          <p>Presentations</p>
-          <ul>
+          <p data-it="Presentazioni">Presentations</p>
+          <ul translate="no">
             <li>6th World Labor Conference (SOLE&#8211;EALE&#8211;AASLE) — Toronto, Canada, June 2025</li>
             <li>100th Annual Conference of the Western Economic Association International (WEAI) — San Francisco, USA, 2025</li>
             <li>52nd Annual Meeting of the European Public Choice Society (EPCS) — Stockholm School of Economics in Riga, Latvia, 2025</li>
@@ -291,22 +317,22 @@
     <!-- 4. Female political representation -->
     <div class="pub-item" id="work-budget-forecast-errors" data-topics="political-economy public-economics">
       <div class="pub-title-row">
-        <a class="pub-title" href="#paper/budget-forecast-errors">Female Political Representation and Budget Forecast Errors</a>
-        <span class="badge badge-pub">Published</span>
+        <a class="pub-title" translate="no" href="#paper/budget-forecast-errors">Female Political Representation and Budget Forecast Errors</a>
+        <span class="badge badge-pub" data-it="Pubblicato">Published</span>
       </div>
       <div class="pub-meta">European Journal of Political Economy, 2025, 90, p.102766</div>
-      <div class="pub-authors">with <a href="https://madebenedetto.com/" target="_blank">De Benedetto M.</a> and <a href="https://www.pasqualegiacobbe.com/home-page" target="_blank">Giacobbe P.</a></div>
+      <div class="pub-authors"><span data-it="con">with</span> <a href="https://madebenedetto.com/" target="_blank">De Benedetto M.</a> <span data-it="e">and</span> <a href="https://www.pasqualegiacobbe.com/home-page" target="_blank">Giacobbe P.</a></div>
       <div class="paper-actions">
         <button class="toggle-btn" type="button" aria-expanded="false" aria-controls="abstract-budget-forecast-errors">
-        <span class="toggle-arrow" aria-hidden="true">&#9658;</span> Abstract &amp; presentations
+        <span class="toggle-arrow" aria-hidden="true">&#9658;</span> <span data-it="Abstract e presentazioni">Abstract &amp; presentations</span>
       </button>
-        <a href="https://www.sciencedirect.com/science/article/pii/S0176268025001260" target="_blank" rel="noopener noreferrer" title="Open access">Published version <span aria-hidden="true">↗</span></a>
+        <a href="https://www.sciencedirect.com/science/article/pii/S0176268025001260" target="_blank" rel="noopener noreferrer" title="Open access" data-it-title="Accesso aperto"><span data-it="Versione pubblicata">Published version</span> <span aria-hidden="true">↗</span></a>
         <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5212730" target="_blank" rel="noopener noreferrer" title="Female Representation and Budget Forecast Errors">SSRN <span aria-hidden="true">↗</span></a>
-        <button type="button" class="cite-btn" aria-expanded="false" aria-controls="cite-budget-forecast-errors">Cite</button>
+        <button type="button" class="cite-btn" aria-expanded="false" aria-controls="cite-budget-forecast-errors" data-it="Cita">Cite</button>
       </div>
       <div class="citation" id="cite-budget-forecast-errors" hidden></div>
       <div class="pub-expandable" id="abstract-budget-forecast-errors">
-        <p class="abstract">
+        <p class="abstract" data-it="Il lavoro esamina come la rappresentanza femminile nelle giunte comunali, i principali organi decisionali in materia di bilancio negli enti locali italiani, incida sulla precisione e sulla distorsione delle previsioni di bilancio. Per identificare gli effetti causali sfruttiamo la legge 56/2014, che ha introdotto quote di genere nei comuni con più di 3.000 abitanti. Con un approccio a variabili strumentali stimiamo che un aumento di un punto percentuale della quota di assessore riduca gli errori di previsione delle spese e delle entrate rispettivamente dello 0,5% e dello 0,4%. Si attenua inoltre la tendenza a formulare previsioni eccessivamente ottimistiche, soprattutto negli anni preelettorali. L’analisi dei meccanismi evidenzia il ruolo di maggiori competenze tecniche e di minori margini di manipolazione politica. Gli effetti più marcati si osservano nella spesa sociale e nelle regioni in cui è più debole la responsabilizzazione degli amministratori.">
           This paper examines how female representation in municipal executive boards — the primary budgetary
           decision-making bodies in Italian local governments — affects both the accuracy and bias of budget
           forecasts. We exploit Law 56/2014, which mandated gender quotas in municipalities with more than 3,000
@@ -318,8 +344,8 @@
           strongest effects observed in social spending and in regions with weaker accountability.
         </p>
         <div class="conf-list">
-          <p>Presentations</p>
-          <ul>
+          <p data-it="Presentazioni">Presentations</p>
+          <ul translate="no">
             <li>66th Annual Conference of the Italian Economic Association (SIE) — University of Naples Parthenope, Italy, 2025</li>
             <li>37th Annual Conference of the Italian Society for Public Economics (SIEP) — University of Naples Federico II, Italy, 2025</li>
           </ul>
@@ -330,20 +356,20 @@
     <!-- 4. Environmental risk -->
     <div class="pub-item" id="work-environmental-risk-and-inequality" data-topics="public-economics">
       <div class="pub-title-row">
-        <a class="pub-title" href="#paper/environmental-risk-and-inequality">Enhancing the Understanding of Income Inequality among Italian Municipalities: The Role of Environmental Risk</a>
-        <span class="badge badge-pub">Published</span>
+        <a class="pub-title" translate="no" href="#paper/environmental-risk-and-inequality">Enhancing the Understanding of Income Inequality among Italian Municipalities: The Role of Environmental Risk</a>
+        <span class="badge badge-pub" data-it="Pubblicato">Published</span>
       </div>
-      <div class="pub-meta">Italian Economic Journal, 2026, 12(1), pp. 257–342 · Online first 2025</div>
-      <div class="pub-authors">with Errico L. and Rondinella S.</div>
+      <div class="pub-meta">Italian Economic Journal, 2026, 12(1), pp. 257–342 · <span data-it="Online dal">Online first</span> 2025</div>
+      <div class="pub-authors"><span data-it="con">with</span> Errico L. <span data-it="e">and</span> Rondinella S.</div>
       <div class="paper-actions">
         <button class="toggle-btn" type="button" aria-expanded="false" aria-controls="abstract-environmental-risk-and-inequality">
         <span class="toggle-arrow" aria-hidden="true">&#9658;</span> Abstract
       </button>
-        <button type="button" class="cite-btn" aria-expanded="false" aria-controls="cite-environmental-risk-and-inequality">Cite</button>
+        <button type="button" class="cite-btn" aria-expanded="false" aria-controls="cite-environmental-risk-and-inequality" data-it="Cita">Cite</button>
       </div>
       <div class="citation" id="cite-environmental-risk-and-inequality" hidden></div>
       <div class="pub-expandable" id="abstract-environmental-risk-and-inequality">
-        <p class="abstract">
+        <p class="abstract" data-it="Lo studio analizza la relazione tra rischi ambientali e disuguaglianza dei redditi nei comuni italiani utilizzando un’ampia base di dati relativa al periodo 2010–2020. Consideriamo il rischio idrogeologico, le frane, la presenza di zone vulcaniche e i terremoti. Nei comuni più esposti, in particolare al rischio idrogeologico e di frana, la disuguaglianza dei redditi è significativamente più elevata. Il rischio sismico, soprattutto nel Mezzogiorno, si associa invece a livelli di disuguaglianza più bassi. Una possibile spiegazione è che gli individui più abbienti siano maggiormente esposti a perdite immobiliari e finanziarie, aggravate dall’incertezza economica legata a questi rischi. I risultati evidenziano l’importanza di strategie mirate di mitigazione e di politiche di comunicazione efficaci, capaci di contenere sia i danni fisici sia l’incertezza economica che ne deriva, favorendo esiti distributivi più equi.">
           This study examines the relationship between environmental risks — such as hydrogeological hazards,
           landslides, volcanic zones, and earthquakes — and income inequality across Italian municipalities,
           using a comprehensive dataset from 2010 to 2020. Our analysis reveals that municipalities exposed to
@@ -362,20 +388,20 @@
     <!-- 5. Albanian community -->
     <div class="pub-item" id="work-ethnic-minorities-and-inequality" data-topics="public-economics">
       <div class="pub-title-row">
-        <a class="pub-title" href="#paper/ethnic-minorities-and-inequality">Ethnic Minorities and Income Inequality: The Albanian Community in Italy</a>
-        <span class="badge badge-pub">Published</span>
+        <a class="pub-title" translate="no" href="#paper/ethnic-minorities-and-inequality">Ethnic Minorities and Income Inequality: The Albanian Community in Italy</a>
+        <span class="badge badge-pub" data-it="Pubblicato">Published</span>
       </div>
       <div class="pub-meta">Journal of Economic Studies, 2025, 52(1), pp.38&#8211;54</div>
-      <div class="pub-authors">with Errico L. and Rondinella S.</div>
+      <div class="pub-authors"><span data-it="con">with</span> Errico L. <span data-it="e">and</span> Rondinella S.</div>
       <div class="paper-actions">
         <button class="toggle-btn" type="button" aria-expanded="false" aria-controls="abstract-ethnic-minorities-and-inequality">
         <span class="toggle-arrow" aria-hidden="true">&#9658;</span> Abstract
       </button>
-        <button type="button" class="cite-btn" aria-expanded="false" aria-controls="cite-ethnic-minorities-and-inequality">Cite</button>
+        <button type="button" class="cite-btn" aria-expanded="false" aria-controls="cite-ethnic-minorities-and-inequality" data-it="Cita">Cite</button>
       </div>
       <div class="citation" id="cite-ethnic-minorities-and-inequality" hidden></div>
       <div class="pub-expandable" id="abstract-ethnic-minorities-and-inequality">
-        <p class="abstract">
+        <p class="abstract" data-it="Lo studio esamina se i livelli di disuguaglianza dei redditi delle minoranze etniche differiscano da quelli della popolazione ospitante. A questo scopo sfruttiamo un episodio peculiare della storia dell’immigrazione in Italia, l’insediamento di diverse comunità albanesi nel Mezzogiorno durante il XVI secolo. La collocazione delle comunità nella stessa area geografica, spesso in comuni confinanti, consente di studiare il ruolo dei tratti culturali nella disuguaglianza dei redditi. I risultati, confermati da diverse verifiche di robustezza, indicano che nei comuni di origine albanese che conservano la propria identità e le proprie tradizioni la concentrazione dei redditi è inferiore di circa il 2% rispetto a comuni italiani simili. Queste evidenze possono contribuire a orientare le politiche che tengono conto degli effetti di lungo periodo dell’immigrazione sulla disuguaglianza dei redditi.">
           This study explores whether ethnic minorities exhibit varying levels of income inequality compared to
           the host population. The research leverages a unique immigration event in Italy, specifically the
           settlement of multiple Albanian groups in southern Italy during the 16th century. This historical
@@ -393,21 +419,21 @@
     <!-- 7. Priming -->
     <div class="pub-item" id="work-priming-student-identity">
       <div class="pub-title-row">
-        <a class="pub-title" href="#paper/priming-student-identity">The Effect of Priming Student Identity on IQ-Test Score: Evidence from a Randomized Control Trial</a>
-        <span class="badge badge-pub">Published</span>
+        <a class="pub-title" translate="no" href="#paper/priming-student-identity">The Effect of Priming Student Identity on IQ-Test Score: Evidence from a Randomized Control Trial</a>
+        <span class="badge badge-pub" data-it="Pubblicato">Published</span>
       </div>
-      <div class="pub-meta">Italian Economic Journal, 2024, 10(2), pp. 733–759 · Online first 2023</div>
-      <div class="pub-authors">with Ordine P. and Rose G.</div>
+      <div class="pub-meta">Italian Economic Journal, 2024, 10(2), pp. 733–759 · <span data-it="Online dal">Online first</span> 2023</div>
+      <div class="pub-authors"><span data-it="con">with</span> Ordine P. <span data-it="e">and</span> Rose G.</div>
       <div class="paper-actions">
         <button class="toggle-btn" type="button" aria-expanded="false" aria-controls="abstract-priming-student-identity">
-        <span class="toggle-arrow" aria-hidden="true">&#9658;</span> Abstract &amp; presentations
+        <span class="toggle-arrow" aria-hidden="true">&#9658;</span> <span data-it="Abstract e presentazioni">Abstract &amp; presentations</span>
       </button>
         <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4207809" target="_blank" rel="noopener noreferrer" title="The Effect of Priming Student Identity on Iq-Test Score: Evidence from a Randomized Control Trial">SSRN <span aria-hidden="true">↗</span></a>
-        <button type="button" class="cite-btn" aria-expanded="false" aria-controls="cite-priming-student-identity">Cite</button>
+        <button type="button" class="cite-btn" aria-expanded="false" aria-controls="cite-priming-student-identity" data-it="Cita">Cite</button>
       </div>
       <div class="citation" id="cite-priming-student-identity" hidden></div>
       <div class="pub-expandable" id="abstract-priming-student-identity">
-        <p class="abstract">
+        <p class="abstract" data-it="Il lavoro valuta se rendere più evidente agli studenti la propria identità di studenti possa aumentarne l’impegno e migliorare i risultati in un test del quoziente intellettivo. L’ipotesi di partenza è che il comportamento individuale sia spesso influenzato da stimoli che agiscono a livello inconscio e predispongono le persone ad agire in determinati modi. Abbiamo condotto un esperimento randomizzato controllato tra gli studenti di due università europee, la University of Essex nel Regno Unito e l’Università della Calabria in Italia. Gli studenti esposti a immagini e video mirati a richiamare la loro identità di studenti ottengono punteggi più alti rispetto a quelli esposti a immagini e video neutri.">
           This work evaluates whether by rendering more salient to students their own student identity it is
           possible to increase their effort and performance in an IQ-test. The idea is based on the assumption
           that individuals' behaviour is often influenced by cues that work subconsciously and prime them to
@@ -417,8 +443,8 @@
           identity more salient obtain higher IQ-test scores than students exposed to neutral pictures/videos.
         </p>
         <div class="conf-list">
-          <p>Presentations</p>
-          <ul>
+          <p data-it="Presentazioni">Presentations</p>
+          <ul translate="no">
             <li>37th Conference of the Italian Association of Labour Economics (AIEL)</li>
             <li>XXXV European Society for Population Economics (ESPE)</li>
           </ul>
@@ -426,24 +452,24 @@
       </div>
     </div>
 
-    <h2>Other Publications</h2>
+    <h2 data-it="Altre pubblicazioni">Other Publications</h2>
 
     <div class="pub-item" id="work-identity-and-disciplinary-gaps">
       <div class="pub-title-row">
-        <a class="pub-title" href="#paper/identity-and-disciplinary-gaps">Identity and Disciplinary Gaps in Professional Football: Evidence from Refereeing Decisions</a>
-        <span class="badge badge-pub">Published</span>
+        <a class="pub-title" translate="no" href="#paper/identity-and-disciplinary-gaps">Identity and Disciplinary Gaps in Professional Football: Evidence from Refereeing Decisions</a>
+        <span class="badge badge-pub" data-it="Pubblicato">Published</span>
       </div>
       <div class="pub-meta">Journal of Economic Studies, 2026, pp.1&#8211;12</div>
-      <div class="pub-authors">with De Luca D., Ferrari D. and <a href="https://www.pasqualegiacobbe.com/home-page" target="_blank" rel="noopener">Giacobbe P.</a></div>
+      <div class="pub-authors"><span data-it="con">with</span> De Luca D., Ferrari D. <span data-it="e">and</span> <a href="https://www.pasqualegiacobbe.com/home-page" target="_blank" rel="noopener">Giacobbe P.</a></div>
       <div class="paper-actions">
         <button class="toggle-btn" type="button" aria-expanded="false" aria-controls="abstract-identity-and-disciplinary-gaps">
         <span class="toggle-arrow" aria-hidden="true">&#9658;</span> Abstract
       </button>
-        <button type="button" class="cite-btn" aria-expanded="false" aria-controls="cite-identity-and-disciplinary-gaps">Cite</button>
+        <button type="button" class="cite-btn" aria-expanded="false" aria-controls="cite-identity-and-disciplinary-gaps" data-it="Cita">Cite</button>
       </div>
       <div class="citation" id="cite-identity-and-disciplinary-gaps" hidden></div>
       <div class="pub-expandable" id="abstract-identity-and-disciplinary-gaps">
-        <p class="abstract">
+        <p class="abstract" data-it="Studiamo se, nelle competizioni UEFA, la probabilità di ricevere un cartellino giallo o rosso differisca tra compagni di squadra neri e non neri. Utilizziamo 92.022 osservazioni a livello di giocatore e partita ed effetti fissi per ciascuna combinazione di partita e squadra, così da confrontare compagni di squadra nello stesso incontro. Il divario stimato è di 0,83 punti percentuali per le ammonizioni e di 0,18 punti per le espulsioni. I giocatori neri commettono e subiscono più falli, mentre il saldo tra falli commessi e subiti è simile nei due gruppi. Il divario nelle ammonizioni è più ampio tra i giocatori nel cui Paese di nascita si è verificata una guerra civile quando avevano tra i 7 e i 14 anni. Per questo confronto le stime relative alle espulsioni sono meno precise. Non emergono evidenze chiare di variazioni dei due divari tra le partite in casa e quelle in trasferta.">
           We study whether Black and non-Black teammates differ in their likelihood of receiving a yellow or red
           card in UEFA competitions. Using 92,022 player&#8211;match observations and match-by-team fixed effects,
           we compare teammates within the same game. The estimated gap is 0.83 percentage points for yellow
@@ -458,22 +484,22 @@
     <!-- 2. War, Identity, Referee -->
 <div class="pub-item" id="work-war-identity-and-referee-bias">
   <div class="pub-title-row">
-    <a class="pub-title" href="#paper/war-identity-and-referee-bias">War, Identity, and Referee Bias: Evidence from Professional Football</a>
-    <span class="badge badge-pub">Published</span>
+    <a class="pub-title" translate="no" href="#paper/war-identity-and-referee-bias">War, Identity, and Referee Bias: Evidence from Professional Football</a>
+    <span class="badge badge-pub" data-it="Pubblicato">Published</span>
     <span class="badge badge-award">Editor's Choice</span>
   </div>
   <div class="pub-meta">Journal of Neuroscience, Psychology, and Economics, 2026, 19(2), pp.49&#8211;63</div>
-  <div class="pub-authors">with De Luca D., Ferrari D., <a href="https://www.pasqualegiacobbe.com/home-page" target="_blank">Giacobbe P.</a> and Sam&#224; F.</div>
+  <div class="pub-authors"><span data-it="con">with</span> De Luca D., Ferrari D., <a href="https://www.pasqualegiacobbe.com/home-page" target="_blank">Giacobbe P.</a> <span data-it="e">and</span> Sam&#224; F.</div>
   <div class="paper-actions">
     <button class="toggle-btn" type="button" aria-expanded="false" aria-controls="abstract-war-identity-and-referee-bias">
     <span class="toggle-arrow" aria-hidden="true">&#9658;</span> Abstract
   </button>
     <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5365425" target="_blank" rel="noopener noreferrer" title="War, Identity, and Referee Bias: Evidence from Professional Football">SSRN <span aria-hidden="true">↗</span></a>
-    <button type="button" class="cite-btn" aria-expanded="false" aria-controls="cite-war-identity-and-referee-bias">Cite</button>
+    <button type="button" class="cite-btn" aria-expanded="false" aria-controls="cite-war-identity-and-referee-bias" data-it="Cita">Cite</button>
   </div>
   <div class="citation" id="cite-war-identity-and-referee-bias" hidden></div>
   <div class="pub-expandable" id="abstract-war-identity-and-referee-bias">
-    <p class="abstract">
+    <p class="abstract" data-it="Lo studio esamina se e come la guerra tra Russia e Ucraina abbia influenzato le decisioni arbitrali nel calcio professionistico europeo. Sfruttiamo lo scoppio del conflitto nel febbraio 2022 come shock esogeno e adottiamo un modello a effetti fissi a due vie. Utilizziamo dati dettagliati a livello di giocatore e partita per la UEFA Champions League e l’Europa League nel periodo 2015–2025. Dopo l’inizio della guerra, nelle partite dirette da arbitri ucraini i calciatori russi hanno registrato una probabilità significativamente più alta di ricevere un cartellino rosso. Non emergono effetti analoghi per sanzioni meno gravi, come le ammonizioni, o per le misure ordinarie delle interazioni in campo. L’effetto non si estende ai giocatori di altre nazionalità né agli stessi giocatori ucraini. Gli standard arbitrali non sono cambiati in modo generalizzato. L’effetto si concentra su decisioni disciplinari rare e fortemente discrezionali in contesti in cui l’identità nazionale assume particolare rilievo. I risultati mostrano come i grandi conflitti geopolitici possano produrre distorsioni selettive dei comportamenti anche in ambiti fortemente regolamentati e formalmente neutrali come lo sport internazionale.">
       This study examines whether and how the Russia&#8211;Ukraine war influenced refereeing behavior in European
       professional football. Exploiting the outbreak of the conflict in February 2022 as an exogenous shock,
       we implement a two-way fixed effects framework using detailed player&#8211;match data from UEFA Champions
@@ -494,21 +520,21 @@
     <!-- 6. Home advantage women's leagues -->
     <div class="pub-item" id="work-home-advantage">
       <div class="pub-title-row">
-        <a class="pub-title" href="#paper/home-advantage">Home Advantage, Crowding, and Gender Referee: Evidence from Major Women's Leagues</a>
-        <span class="badge badge-pub">Published</span>
+        <a class="pub-title" translate="no" href="#paper/home-advantage">Home Advantage, Crowding, and Gender Referee: Evidence from Major Women's Leagues</a>
+        <span class="badge badge-pub" data-it="Pubblicato">Published</span>
         <span class="badge badge-award">Editor's Choice</span>
       </div>
       <div class="pub-meta">Journal of Neuroscience, Psychology, and Economics, 2024, 17(3&#8211;4), p.145</div>
-      <div class="pub-authors">with Errico L., Ferrari D., Morabito L. and Rondinella S.</div>
+      <div class="pub-authors"><span data-it="con">with</span> Errico L., Ferrari D., Morabito L. <span data-it="e">and</span> Rondinella S.</div>
       <div class="paper-actions">
         <button class="toggle-btn" type="button" aria-expanded="false" aria-controls="abstract-home-advantage">
         <span class="toggle-arrow" aria-hidden="true">&#9658;</span> Abstract
       </button>
-        <button type="button" class="cite-btn" aria-expanded="false" aria-controls="cite-home-advantage">Cite</button>
+        <button type="button" class="cite-btn" aria-expanded="false" aria-controls="cite-home-advantage" data-it="Cita">Cite</button>
       </div>
       <div class="citation" id="cite-home-advantage" hidden></div>
       <div class="pub-expandable" id="abstract-home-advantage">
-        <p class="abstract">
+        <p class="abstract" data-it="L’articolo analizza il vantaggio di giocare in casa nei principali campionati di calcio femminile, sia in termini di prestazione delle squadre sia di decisioni arbitrali. Per studiare il ruolo dell’affollamento misuriamo la densità del pubblico negli stadi, superando la semplice distinzione tra partite a porte aperte e a porte chiuse. Utilizziamo una banca dati originale che copre diversi campionati di calcio femminile dal 2018 al 2023. Negli stadi più affollati le squadre di casa ottengono risultati migliori per tutti gli indicatori esaminati. I risultati suggeriscono che, oltre alla presenza dei tifosi, conti il rumore prodotto dal pubblico. Per le decisioni arbitrali osserviamo un lieve vantaggio per la squadra di casa soltanto nelle partite dirette da uomini, indipendentemente dall’affollamento dello stadio. Questo risultato suggerisce che gli arbitri possano risentire della pressione del fattore campo più delle arbitre.">
           This article explores the presence of home advantage concerning both team performance and referee
           decisions in major women's soccer leagues. Specifically, we investigate whether this phenomenon is
           associated with crowding, using stadium attendance density as an explanatory factor, moving beyond
@@ -526,21 +552,21 @@
     <!-- 8. University-Court -->
     <div class="pub-item" id="work-university-court-proximity" data-topics="public-economics">
       <div class="pub-title-row">
-        <a class="pub-title" href="#paper/university-court-proximity">University-Court Proximity: What Are the Effects on the Legal System Performance?</a>
-        <span class="badge badge-pub">Published</span>
+        <a class="pub-title" translate="no" href="#paper/university-court-proximity">University-Court Proximity: What Are the Effects on the Legal System Performance?</a>
+        <span class="badge badge-pub" data-it="Pubblicato">Published</span>
       </div>
       <div class="pub-meta">Regional Economy, 2023, 7(Q1), pp.21&#8211;33</div>
-      <div class="pub-authors">with Errico L. and Rondinella S.</div>
+      <div class="pub-authors"><span data-it="con">with</span> Errico L. <span data-it="e">and</span> Rondinella S.</div>
       <div class="paper-actions">
         <button class="toggle-btn" type="button" aria-expanded="false" aria-controls="abstract-university-court-proximity">
         <span class="toggle-arrow" aria-hidden="true">&#9658;</span> Abstract
       </button>
-        <a href="https://www.regionaleconomy.eu/RePEc/pdf/7Q1/21-33.pdf" target="_blank" rel="noopener noreferrer" title="Open access">Published version <span aria-hidden="true">↗</span></a>
-        <button type="button" class="cite-btn" aria-expanded="false" aria-controls="cite-university-court-proximity">Cite</button>
+        <a href="https://www.regionaleconomy.eu/RePEc/pdf/7Q1/21-33.pdf" target="_blank" rel="noopener noreferrer" title="Open access" data-it-title="Accesso aperto"><span data-it="Versione pubblicata">Published version</span> <span aria-hidden="true">↗</span></a>
+        <button type="button" class="cite-btn" aria-expanded="false" aria-controls="cite-university-court-proximity" data-it="Cita">Cite</button>
       </div>
       <div class="citation" id="cite-university-court-proximity" hidden></div>
       <div class="pub-expandable" id="abstract-university-court-proximity">
-        <p class="abstract">
+        <p class="abstract" data-it="Il lavoro studia se e in quale misura la vicinanza tra la sede di un tribunale e l’università più prossima incida sulla produttività giudiziaria. Utilizziamo i dati del Ministero della Giustizia italiano relativi al periodo 2014–2021 e consideriamo come variabile di risultato la durata dei procedimenti. Il tempo medio necessario per concludere un procedimento aumenta all’aumentare della distanza tra tribunale e università. I benefici derivanti dalle ricadute territoriali della vicinanza a un’università si osservano tuttavia solo per i tribunali del Centro-Nord.">
           This paper investigates whether and to what extent the proximity of the court location and the nearest
           university affect court productivity. We exploit data from the Italian Ministry of Justice during the
           period 2014&#8211;2021 by considering the length of proceedings as the outcome variable. Results show that
@@ -551,17 +577,17 @@
       </div>
     </div>
 
-    <h2>Contributions to Institutional Reports</h2>
+    <h2 data-it="Contributi a rapporti istituzionali">Contributions to Institutional Reports</h2>
 
     <div class="pub-item" id="work-reddito-di-liberta" data-topics="public-economics gender-based-violence">
       <div class="pub-title-row">
-        <a class="pub-title" href="#paper/reddito-di-liberta">Il Reddito di Libert&#224; e l&#8217;autonomia economica delle donne vittime di violenza</a>
+        <a class="pub-title" translate="no" href="#paper/reddito-di-liberta">Il Reddito di Libert&#224; e l&#8217;autonomia economica delle donne vittime di violenza</a>
       </div>
       <div class="pub-meta"><em>XXV Rapporto Annuale INPS</em>, Istituto Nazionale della Previdenza Sociale, 2026</div>
-      <div class="pub-authors">with Bhalotra S., Ordine P., Rose G. and Rubolino E.</div>
+      <div class="pub-authors"><span data-it="con">with</span> Bhalotra S., Ordine P., Rose G. <span data-it="e">and</span> Rubolino E.</div>
       <div class="paper-actions">
-        <a href="https://www.inps.it/content/dam/inps-site/pdf/dati-analisi-bilanci/rapporti-annuali/xxv-rapporto-annuale/Rapporto_annuale_XXV_2026.pdf#page=229" target="_blank" rel="noopener noreferrer" title="INPS, Box 2.3 (PDF)">Report · pp. 228–231 <span aria-hidden="true">↗</span></a>
-        <button type="button" class="cite-btn" aria-expanded="false" aria-controls="cite-reddito-di-liberta">Cite</button>
+        <a href="https://www.inps.it/content/dam/inps-site/pdf/dati-analisi-bilanci/rapporti-annuali/xxv-rapporto-annuale/Rapporto_annuale_XXV_2026.pdf#page=229" target="_blank" rel="noopener noreferrer" title="INPS, Box 2.3 (PDF)"><span data-it="Rapporto · pp.">Report · pp.</span> 228–231 <span aria-hidden="true">↗</span></a>
+        <button type="button" class="cite-btn" aria-expanded="false" aria-controls="cite-reddito-di-liberta" data-it="Cita">Cite</button>
       </div>
       <div class="citation" id="cite-reddito-di-liberta" hidden></div>
     </div>
@@ -569,31 +595,31 @@
 
   <!-- ══ RESEARCH ══ -->
   <section class="page" id="page-research">
-    <h1>Research</h1>
+    <h1 data-it="Ricerca">Research</h1>
 
     <!-- ══ WORKING PAPERS ══ -->
-    <h2 id="working-anchor">Working papers</h2>
+    <h2 id="working-anchor" data-it="Working paper">Working papers</h2>
 
     <!-- WP: Running a Tight Ship -->
     <div class="pub-item" id="work-running-a-tight-ship" data-topics="political-economy public-economics">
       <div class="pub-title-row pub-title-row--badges">
-        <a class="pub-title" href="#paper/running-a-tight-ship">Running a Tight Ship: Female Political Representation and Discretion in Public Procurement</a>
+        <a class="pub-title" translate="no" href="#paper/running-a-tight-ship">Running a Tight Ship: Female Political Representation and Discretion in Public Procurement</a>
         <div class="pub-badges">
           <span class="badge badge-rr">R&amp;R &mdash; Journal of Law, Economics and Organization</span>
           <span class="badge badge-award">Job Market Paper</span>
         </div>
       </div>
-      <div class="pub-authors">with <a href="https://www.pasqualegiacobbe.com/home-page" target="_blank">Giacobbe P.</a> and <a href="https://madebenedetto.com/" target="_blank">De Benedetto M.</a></div>
+      <div class="pub-authors"><span data-it="con">with</span> <a href="https://www.pasqualegiacobbe.com/home-page" target="_blank">Giacobbe P.</a> <span data-it="e">and</span> <a href="https://madebenedetto.com/" target="_blank">De Benedetto M.</a></div>
       <div class="paper-actions">
         <button class="toggle-btn" type="button" aria-expanded="false" aria-controls="abstract-running-a-tight-ship">
-        <span class="toggle-arrow" aria-hidden="true">&#9658;</span> Abstract &amp; presentations
+        <span class="toggle-arrow" aria-hidden="true">&#9658;</span> <span data-it="Abstract e presentazioni">Abstract &amp; presentations</span>
       </button>
         <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7458680" target="_blank" rel="noopener noreferrer" title="Running a Tight Ship: Female Political Representation and Discretion in Public Procurement">SSRN <span aria-hidden="true">↗</span></a>
-        <button type="button" class="cite-btn" aria-expanded="false" aria-controls="cite-running-a-tight-ship">Cite</button>
+        <button type="button" class="cite-btn" aria-expanded="false" aria-controls="cite-running-a-tight-ship" data-it="Cita">Cite</button>
       </div>
       <div class="citation" id="cite-running-a-tight-ship" hidden></div>
       <div class="pub-expandable" id="abstract-running-a-tight-ship">
-        <p class="abstract">
+        <p class="abstract" data-it="Il lavoro esamina se la rappresentanza politica femminile incida sull’uso della discrezionalità negli appalti pubblici locali. Abbiniamo i dati sugli amministratori comunali italiani a quelli sui singoli contratti per il periodo 2010–2019 e sfruttiamo la legge 56/2014, che ha introdotto vincoli di equilibrio di genere nelle giunte dei comuni con più di 3.000 abitanti. Come strumento per la quota di assessore utilizziamo l’esposizione alla riforma, determinata congiuntamente dalla soglia demografica e dalla data delle prime elezioni successive alla riforma. Un aumento di una deviazione standard della rappresentanza femminile riduce gli affidamenti diretti e la concentrazione degli importi in prossimità delle soglie rispettivamente di 0,19 e 0,33 deviazioni standard. Aumenta inoltre il numero di offerenti, senza incidere sulle aggiudicazioni ripetute alle stesse imprese né peggiorare la gestione dei contratti. Gli effetti sugli affidamenti diretti interessano diversi settori. Per gli appalti legati alla disabilità aumenta la quota dei contratti e si riduce la concentrazione degli importi in prossimità delle soglie. I risultati sono più marcati nel Mezzogiorno e non sono spiegati dalla selezione per livello di istruzione o dal genere del sindaco. Sono robusti a campioni e specificazioni alternativi, test placebo e stime difference-in-differences con trattamento scaglionato.">
           This paper examines whether female political representation affects the use of discretion in local public procurement.
           Combining Italian municipal political records with contract-level procurement data for 2010&#8211;2019, we exploit Law 56/2014,
           which mandated gender balance in executive committees above 3,000 inhabitants. We instrument the female share of aldermen
@@ -605,8 +631,8 @@
           and remain robust across alternative samples and specifications, placebo tests, and staggered difference-in-differences estimates.
         </p>
         <div class="conf-list">
-          <p>Presentations</p>
-          <ul>
+          <p data-it="Presentazioni">Presentations</p>
+          <ul translate="no">
             <li>38th Annual Conference of the Italian Society for Public Economics (SIEP) — University of Modena, Italy, 2026</li>
           </ul>
         </div>
@@ -616,20 +642,20 @@
 <!-- WP1: Political Economy of Femicides -->
     <div class="pub-item" id="work-political-economy-of-femicides" data-topics="political-economy public-economics gender-based-violence">
       <div class="pub-title-row">
-        <a class="pub-title" href="#paper/political-economy-of-femicides">The Political Economy of Femicides: Local Spending Responses, Electoral Incentives and Nationality Bias</a>
-        <span class="badge badge-rev">Under Review</span>
+        <a class="pub-title" translate="no" href="#paper/political-economy-of-femicides">The Political Economy of Femicides: Local Spending Responses, Electoral Incentives and Nationality Bias</a>
+        <span class="badge badge-rev" data-it="In valutazione">Under Review</span>
       </div>
-      <div class="pub-authors">with <a href="https://sites.google.com/view/pbuonanno/" target="_blank">Buonanno P.</a> and <a href="https://www.pasqualegiacobbe.com/home-page" target="_blank">Giacobbe P.</a></div>
+      <div class="pub-authors"><span data-it="con">with</span> <a href="https://sites.google.com/view/pbuonanno/" target="_blank">Buonanno P.</a> <span data-it="e">and</span> <a href="https://www.pasqualegiacobbe.com/home-page" target="_blank">Giacobbe P.</a></div>
       <div class="paper-actions">
         <button class="toggle-btn" type="button" aria-expanded="false" aria-controls="abstract-political-economy-of-femicides">
-        <span class="toggle-arrow" aria-hidden="true">&#9658;</span> Abstract &amp; presentations
+        <span class="toggle-arrow" aria-hidden="true">&#9658;</span> <span data-it="Abstract e presentazioni">Abstract &amp; presentations</span>
       </button>
         <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5840342" target="_blank" rel="noopener noreferrer" title="The Political Economy of Femicides: Local Spending Responses, Electoral Incentives and Nationality Bias">SSRN <span aria-hidden="true">↗</span></a>
-        <button type="button" class="cite-btn" aria-expanded="false" aria-controls="cite-political-economy-of-femicides">Cite</button>
+        <button type="button" class="cite-btn" aria-expanded="false" aria-controls="cite-political-economy-of-femicides" data-it="Cita">Cite</button>
       </div>
       <div class="citation" id="cite-political-economy-of-femicides" hidden></div>
       <div class="pub-expandable" id="abstract-political-economy-of-femicides">
-        <p class="abstract">
+        <p class="abstract" data-it="Studiamo come i comuni italiani modifichino le politiche di bilancio dopo un femminicidio e se le preoccupazioni legate all’immigrazione ne influenzino la risposta. Abbiniamo dati amministrativi sui femminicidi ai bilanci comunali e utilizziamo modelli difference-in-differences con trattamento scaglionato, considerando i femminicidi come eventi che accrescono l’attenzione locale verso la violenza. Dopo un femminicidio la spesa per la sicurezza aumenta in modo consistente e persistente, soprattutto per la polizia locale. Si espandono di poco la prevenzione e i servizi sociali per le donne a rischio. La risposta è molto più ampia e duratura quando l’autore è nato all’estero. I risultati suggeriscono che i reati di grande risonanza commessi da stranieri vengano presentati nel dibattito politico come minacce all’ordine pubblico, indirizzando risorse scarse verso misure di sicurezza visibili a scapito del sostegno alle vittime.">
           We study how Italian municipalities adjust fiscal policy after femicides and whether migration-related
           concerns shape these responses. Linking administrative data on femicides with municipal budgets, we use
           staggered difference-in-differences models treating femicides as shocks to the local salience of violence.
@@ -640,8 +666,8 @@
           measures instead of victim-support.
         </p>
         <div class="conf-list">
-          <p>Presentations</p>
-          <ul>
+          <p data-it="Presentazioni">Presentations</p>
+          <ul translate="no">
             <li>37th Annual Conference of the Italian Society for Public Economics (SIEP) — University of Naples Federico II, Italy, 2025</li>
             <li>40th Annual Meeting of the European Economic Association (EEA) — Bordeaux School of Economics, France, 2025</li>
           </ul>
@@ -657,17 +683,17 @@
     <!-- WP4: Soccer matches & IPV -->
     <div class="pub-item" id="work-soccer-and-intimate-partner-violence" data-topics="gender-based-violence">
       <div class="pub-title-row">
-        <a class="pub-title" href="#paper/soccer-and-intimate-partner-violence">Soccer Matches as Emotional Stressors and Intimate Partner Violence: Evidence from Daily AVC Admissions</a>
-        <span class="badge badge-rev">Under Review</span>
+        <a class="pub-title" translate="no" href="#paper/soccer-and-intimate-partner-violence">Soccer Matches as Emotional Stressors and Intimate Partner Violence: Evidence from Daily AVC Admissions</a>
+        <span class="badge badge-rev" data-it="In valutazione">Under Review</span>
       </div>
-      <div class="pub-authors">with De Luca D., <a href="https://www.pasqualegiacobbe.com/home-page" target="_blank">Giacobbe P.</a>, Ordine P. and Rose G.</div>
+      <div class="pub-authors"><span data-it="con">with</span> De Luca D., <a href="https://www.pasqualegiacobbe.com/home-page" target="_blank">Giacobbe P.</a>, Ordine P. <span data-it="e">and</span> Rose G.</div>
       <div class="paper-actions">
         <button class="toggle-btn" type="button" aria-expanded="false" aria-controls="abstract-soccer-and-intimate-partner-violence">
-        <span class="toggle-arrow" aria-hidden="true">&#9658;</span> Abstract &amp; presentations
+        <span class="toggle-arrow" aria-hidden="true">&#9658;</span> <span data-it="Abstract e presentazioni">Abstract &amp; presentations</span>
       </button>
       </div>
       <div class="pub-expandable" id="abstract-soccer-and-intimate-partner-violence">
-        <p class="abstract">
+        <p class="abstract" data-it="Per verificare se gli eventi sportivi influenzino la violenza contro le donne, abbiniamo dati giornalieri originali sugli accessi a un centro antiviolenza del Mezzogiorno ai risultati delle partite della squadra di calcio locale nel periodo 2013–2018. Le sconfitte in casa determinano un aumento significativo degli accessi al centro. L’effetto è più intenso quando, secondo le quote delle scommesse, la squadra era favorita. L’aumento si concentra nei casi che coinvolgono partner o ex partner e tra gli autori di nazionalità italiana. I risultati indicano che eventi di forte impatto emotivo possono aggravare le dinamiche di una relazione violenta. Le evidenze suggeriscono inoltre che le donne decidano spesso di chiedere un sostegno formale e di intraprendere un percorso di uscita dalla violenza subito dopo un episodio che segna un punto di svolta in una situazione di abuso già in corso.">
           We merge original daily data on admissions to an Anti-Violence Center (AVC) in Southern Italy with the
           local soccer team's match results from 2013&#8211;2018 to test whether sporting events influence violence
           against women. We find that home defeats lead to a significant increase in AVC admissions, with effects
@@ -678,8 +704,8 @@
           immediately after a tipping point in ongoing abuse.
         </p>
         <div class="conf-list">
-          <p>Presentations</p>
-          <ul>
+          <p data-it="Presentazioni">Presentations</p>
+          <ul translate="no">
             <li>37th Annual Conference of the Italian Society for Public Economics (SIEP) — University of Naples Federico II, Italy, 2025</li>
           </ul>
         </div>
@@ -689,17 +715,17 @@
     <!-- WP5: Aligning Finance -->
     <div class="pub-item" id="work-finance-and-sustainability">
       <div class="pub-title-row">
-        <a class="pub-title" href="#paper/finance-and-sustainability">Aligning Finance with Sustainability: Evidence from Banks</a>
-        <span class="badge badge-rev">Submitted</span>
+        <a class="pub-title" translate="no" href="#paper/finance-and-sustainability">Aligning Finance with Sustainability: Evidence from Banks</a>
+        <span class="badge badge-rev" data-it="Inviato">Submitted</span>
       </div>
-      <div class="pub-authors">with Y&#305;lmaz I., Rondinella S. and Silipo D.</div>
+      <div class="pub-authors"><span data-it="con">with</span> Y&#305;lmaz I., Rondinella S. <span data-it="e">and</span> Silipo D.</div>
       <div class="paper-actions">
         <button class="toggle-btn" type="button" aria-expanded="false" aria-controls="abstract-finance-and-sustainability">
-        <span class="toggle-arrow" aria-hidden="true">&#9658;</span> Abstract &amp; presentations
+        <span class="toggle-arrow" aria-hidden="true">&#9658;</span> <span data-it="Abstract e presentazioni">Abstract &amp; presentations</span>
       </button>
       </div>
       <div class="pub-expandable" id="abstract-finance-and-sustainability">
-        <p class="abstract">
+        <p class="abstract" data-it="Nel 2019 le Nazioni Unite hanno lanciato i Principi per un’attività bancaria sostenibile per allineare l’attività e i portafogli delle banche agli Obiettivi di sviluppo sostenibile dell’ONU e all’Accordo di Parigi sul clima. Oltre metà del settore bancario mondiale ha aderito ai Principi. Per studiare le determinanti dell’adesione e i suoi effetti sui comportamenti e sui risultati delle banche, costruiamo una banca dati che comprende tutte le 277 banche aderenti e un campione di 669 banche comparabili non aderenti in 77 Paesi. Le banche più grandi, quotate e più rischiose hanno una maggiore probabilità di aderire. L’intensità delle emissioni di CO₂ del Paese (CO₂/PIL), i disastri naturali legati al clima, la sensibilità dell’opinione pubblica al riscaldamento globale e l’Accordo di Parigi non aumentano la probabilità di adesione. Un maggiore potere di mercato della banca riduce l’incentivo ad aderire. Dopo l’adesione, i comportamenti e i risultati delle banche aderenti non cambiano significativamente rispetto a quelli delle altre banche. Nelle relazioni annuali le banche aderenti danno ai temi ambientali un’enfasi sproporzionata rispetto alle loro condotte e ai risultati ESG. Solo il 27% comunica informazioni sulle emissioni di CO₂ associate ai prestiti. Nel complesso, lo studio suggerisce che gli attuali Principi delle Nazioni Unite non stimolino la transizione ecologica ed evidenzia la natura simbolica degli impegni ambientali volontari nel settore bancario.">
           To align the bank's business and portfolio with the UN Sustainable Development Goals and the Paris
           Climate Agreement, the United Nations launched in 2019 the UN Principles for Sustainable Banking.
           More than half of the banking industry worldwide adhered to the principles. We build up a dataset
@@ -716,8 +742,8 @@
           symbolic nature of voluntary green commitments in banking.
         </p>
         <div class="conf-list">
-          <p>Presentations</p>
-          <ul>
+          <p data-it="Presentazioni">Presentations</p>
+          <ul translate="no">
             <li>2025 World Finance Conference</li>
             <li>66th Annual Conference of the Italian Economic Association (SIE)</li>
           </ul>
@@ -726,22 +752,22 @@
     </div>
 
     <!-- ══ PERMANENT WORKING PAPERS ══ -->
-    <h2 id="permanent-anchor">Permanent working papers</h2>
+    <h2 id="permanent-anchor" data-it="Working paper permanenti">Permanent working papers</h2>
 
 <!-- WP7: Natural Hazard — solo premio -->
     <div class="pub-item" id="work-natural-hazards-and-inequality" data-topics="public-economics">
       <div class="pub-title-row">
-        <a class="pub-title" href="#paper/natural-hazards-and-inequality">The Role of Natural Hazard on Income Inequality</a>
+        <a class="pub-title" translate="no" href="#paper/natural-hazards-and-inequality">The Role of Natural Hazard on Income Inequality</a>
         <span class="badge badge-award">F. Pastore Award</span>
       </div>
-      <div class="pub-authors">with Errico L. and Rondinella S.</div>
+      <div class="pub-authors"><span data-it="con">with</span> Errico L. <span data-it="e">and</span> Rondinella S.</div>
       <div class="paper-actions">
         <button class="toggle-btn" type="button" aria-expanded="false" aria-controls="abstract-natural-hazards-and-inequality">
-        <span class="toggle-arrow" aria-hidden="true">&#9658;</span> Abstract &amp; presentations
+        <span class="toggle-arrow" aria-hidden="true">&#9658;</span> <span data-it="Abstract e presentazioni">Abstract &amp; presentations</span>
       </button>
       </div>
       <div class="pub-expandable" id="abstract-natural-hazards-and-inequality">
-        <p class="abstract">
+        <p class="abstract" data-it="Lo studio esamina la relazione tra rischi ambientali e disuguaglianza dei redditi all’interno dei comuni italiani nel periodo 2010–2020. Utilizzando una banca dati originale costruita a partire da diverse fonti, analizziamo gli effetti del rischio idrogeologico, delle frane, della presenza di zone vulcaniche e dei terremoti sulla distribuzione dei redditi. I comuni più esposti ai rischi ambientali tendono a presentare una maggiore disuguaglianza dei redditi. Il risultato è riconducibile soprattutto al rischio idrogeologico, alle frane e alle zone vulcaniche. Il rischio sismico sembra invece attenuare la disuguaglianza, in particolare nel Mezzogiorno. I risultati evidenziano l’importanza della prevenzione e della comunicazione sia per mitigare gli effetti dei rischi naturali sia per gestire l’incertezza economica che li accompagna.">
           This study investigates the relationship between environmental risks and income inequality within
           Italian municipalities, utilising data spanning from 2010 to 2020. Specifically, leveraging a unique
           dataset drawing upon various sources, we analyse the impact of environmental hazards such as
@@ -754,8 +780,8 @@
           uncertainty.
         </p>
         <div class="conf-list">
-          <p>Presentations</p>
-          <ul>
+          <p data-it="Presentazioni">Presentations</p>
+          <ul translate="no">
             <li>XXIII AISSEC Scientific Conference — University of Verona&#8211;Vicenza</li>
           </ul>
         </div>
@@ -763,42 +789,42 @@
     </div>
 
     <!-- ══ WORK IN PROGRESS ══ -->
-    <h2 id="wip-anchor">Work in progress</h2>
+    <h2 id="wip-anchor" data-it="Lavori in corso">Work in progress</h2>
 
 <div class="pub-item" id="work-pathways-out-of-violence" data-topics="public-economics gender-based-violence">
       <div class="pub-title-row">
-        <a class="pub-title" href="#paper/pathways-out-of-violence">Pathways out of Violence: Evidence on the Role of a Temporary Cash Transfer to Victims of Abuse in Italy</a>
+        <a class="pub-title" translate="no" href="#paper/pathways-out-of-violence">Pathways out of Violence: Evidence on the Role of a Temporary Cash Transfer to Victims of Abuse in Italy</a>
         <span class="badge badge-award">VisitINPS Fellowship 2024</span>
       </div>
-      <div class="pub-authors">with Bhalotra S., Ordine P., Rose G. and Rubolino E.</div>
+      <div class="pub-authors"><span data-it="con">with</span> Bhalotra S., Ordine P., Rose G. <span data-it="e">and</span> Rubolino E.</div>
     </div>
 
     <div class="pub-item" id="work-female-representation-and-inequality" data-topics="political-economy public-economics">
       <div class="pub-title-row">
-        <a class="pub-title" href="#paper/female-representation-and-inequality">Female Representation and Income Inequality</a>
+        <a class="pub-title" translate="no" href="#paper/female-representation-and-inequality">Female Representation and Income Inequality</a>
       </div>
-      <div class="pub-authors">with <a href="https://www.pasqualegiacobbe.com/home-page" target="_blank">Giacobbe P.</a>, <a href="https://www.domenicomoramarco.com/research" target="_blank">Moramarco D.</a> and Peragine V.</div>
+      <div class="pub-authors"><span data-it="con">with</span> <a href="https://www.pasqualegiacobbe.com/home-page" target="_blank">Giacobbe P.</a>, <a href="https://www.domenicomoramarco.com/research" target="_blank">Moramarco D.</a> <span data-it="e">and</span> Peragine V.</div>
     </div>
 
     <!-- ══ RESTING PAPERS ══ -->
-    <h2 id="resting-anchor">Resting papers</h2>
+    <h2 id="resting-anchor" data-it="Lavori in pausa">Resting papers</h2>
 
 <!-- WP6: Work against Violence — Submitted -->
 <div class="pub-item" id="work-work-against-violence" data-topics="public-economics gender-based-violence">
   <div class="pub-title-row">
-    <a class="pub-title" href="#paper/work-against-violence">Work against Violence Against Women: The Case of Employment Incentives to Victims Hosted by Anti-Violence Centers</a>
+    <a class="pub-title" translate="no" href="#paper/work-against-violence">Work against Violence Against Women: The Case of Employment Incentives to Victims Hosted by Anti-Violence Centers</a>
   </div>
-  <div class="pub-authors">with Ordine P. and Rose G.</div>
+  <div class="pub-authors"><span data-it="con">with</span> Ordine P. <span data-it="e">and</span> Rose G.</div>
   <div class="paper-actions">
     <button class="toggle-btn" type="button" aria-expanded="false" aria-controls="abstract-work-against-violence">
-    <span class="toggle-arrow" aria-hidden="true">&#9658;</span> Abstract &amp; presentations
+    <span class="toggle-arrow" aria-hidden="true">&#9658;</span> <span data-it="Abstract e presentazioni">Abstract &amp; presentations</span>
   </button>
     <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5337676" target="_blank" rel="noopener noreferrer" title="Work against Violence Against Women: The Case of Employment Incentives to Victims Hosted by Anti-Violence Centers">SSRN <span aria-hidden="true">↗</span></a>
-    <button type="button" class="cite-btn" aria-expanded="false" aria-controls="cite-work-against-violence">Cite</button>
+    <button type="button" class="cite-btn" aria-expanded="false" aria-controls="cite-work-against-violence" data-it="Cita">Cite</button>
   </div>
   <div class="citation" id="cite-work-against-violence" hidden></div>
   <div class="pub-expandable" id="abstract-work-against-violence">
-    <p class="abstract">
+    <p class="abstract" data-it="Lo studio analizza se le politiche attive volte a migliorare le opportunità di lavoro delle donne vittime di violenza da parte del partner possano ridurre il numero degli episodi di violenza. L’analisi empirica sfrutta una misura temporanea introdotta in Italia nel 2018, che prevedeva incentivi economici per le cooperative sociali che assumevano a tempo indeterminato donne vittime di violenza inserite in un percorso di recupero presso un centro antiviolenza. Per identificare l’effetto utilizziamo la forte eterogeneità nella distribuzione delle cooperative sociali tra le province italiane. Dopo l’introduzione della misura, il numero di casi ricorrenti registrati dai centri antiviolenza è diminuito maggiormente nelle province con una maggiore presenza di imprese destinatarie degli incentivi. La maggiore autonomia economica delle vittime, l’aumento del reddito familiare e la riduzione del tempo di esposizione alla violenza sono tutti meccanismi coerenti con questo risultato.">
       This study analyzes whether active policy measures aimed at improving employment opportunities for women
       who are victims of intimate partner violence might lead to a reduction in the number of violent episodes.
       The empirical study exploits a temporary reform in Italian policy which, in 2018, provided financial
@@ -811,8 +837,8 @@
       all channels consistent with this result.
     </p>
     <div class="conf-list">
-      <p>Presentations</p>
-      <ul>
+      <p data-it="Presentazioni">Presentations</p>
+      <ul translate="no">
         <li>39th Conferences of the Italian Association of Labour Economics (AIEL)</li>
       </ul>
     </div>
@@ -823,55 +849,154 @@
 
   <!-- ══ TEACHING ══ -->
   <section class="page" id="page-teaching">
-    <h1>Teaching</h1>
-    <p style="color:var(--ink-light); font-size:0.92rem;">
-      Feel free to <a href="#contacts">contact me</a> for syllabi or further information.
-    </p>
-
-    <h2>Universit&#224; Magna Graecia di Catanzaro</h2>
-
-    <div class="course-item">
-      <div class="course-name">Political Economy</div>
-      <div class="course-meta">a.y. 2026&#8211;2027</div>
-    </div>
-
-    <div class="course-item">
-      <div class="course-name">Economics of Crime</div>
-      <div class="course-meta">a.y. 2023&#8211;2024 &nbsp;&middot;&nbsp; 2024&#8211;2025 &nbsp;&middot;&nbsp; 2025&#8211;2026 &nbsp;&middot;&nbsp; 2026&#8211;2027</div>
+    <h1 data-it="Didattica">Teaching</h1>
+    <div id="t-info">
+      <div class="t-uni">
+        <span lang="it">Università Magna Graecia di Catanzaro</span>
+        <a href="https://diges.unicz.it/personale/docente/andreamosca" class="t-external"><span data-it="Profilo docente UniCZ">UniCZ faculty profile</span></a>
+      </div>
+      <article class="t-notice" id="exam-notice" aria-labelledby="t-date-title" hidden>
+        <div class="t-flex">
+          <h2 class="t-label" id="t-date-title" data-it="Prossimo appello">Next exam</h2>
+          <a class="t-external" href="https://diges.unicz.it/scarica_allegato/2247"><span data-it="Calendario DiGES">DiGES calendar</span></a>
+        </div>
+        <div class="t-first">
+          <time class="t-stamp"><span class="t-day"></span><span class="t-month"></span></time>
+          <div><h3 data-it="Politica economica">Economic Policy</h3><div class="t-hour"></div></div>
+        </div>
+        <div class="t-actions">
+          <button type="button" class="t-more" aria-expanded="false" aria-controls="t-dates"><span data-it="Altre date">More dates</span><span class="t-sign" aria-hidden="true">+</span></button>
+          <a href="https://web.unicz.it/it/page/servizio-di-prenotazione-esami" class="t-external"><span data-it="Prenotazione esami">Exam registration</span></a>
+        </div>
+        <div id="t-dates" hidden><ul></ul></div>
+      </article>
+      <div class="t-start" data-until="2027-03-10" hidden>
+        <span class="t-label" data-it="Inizio lezioni">First class</span>
+        <a href="https://diges.unicz.it/scarica_allegato/1969#page=3" class="t-external"><span data-it="Economia del crimine · 10 marzo 2027, ore 11:30">Economics of Crime · 10 March 2027, 11:30 am</span></a>
+      </div>
+      <div class="t-flex t-heading">
+        <h2 data-it="Insegnamenti">Courses</h2>
+        <span class="t-label" data-it="A.A. 2026/27">A.Y. 2026/27</span>
+      </div>
+      <article class="t-entry">
+        <div class="t-course">
+          <div><h3 data-it="Politica economica">Economic Policy</h3>
+            <p data-it="OAPP · II anno · I semestre · 8 CFU · 48 ore">OAPP · Year 2 · Semester 1 · 8 ECTS · 48 hours</p>
+          </div>
+          <a class="t-download" download href="teaching/politica-economica-oapp-2026-27.pdf">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg><span data-it="Scarica syllabus">Download syllabus</span> <small>PDF · IT</small>
+          </a>
+        </div>
+        <div class="t-links">
+          <details>
+            <summary><span data-it="Esame e libro">Exam &amp; textbook</span></summary>
+            <div class="t-detail">
+              <p data-it="L’esame è orale e comprende l’analisi grafica dei modelli e, quando necessario, quella matematica.">The oral exam covers economic models, including graphs and, where needed, mathematical analysis.</p>
+              <p>Mankiw &amp; Taylor, <i lang="it">Macroeconomia</i>, Zanichelli, <span data-it="VI edizione italiana">6th Italian edition</span>.</p>
+              <a href="https://diges.unicz.it/syllabus/3101" class="t-external"><span data-it="Syllabus originale UniCZ">Official UniCZ syllabus</span></a>
+            </div>
+          </details>
+          <a class="t-external" href="https://elearning.unicz.it/course/view.php?id=6392&amp;titleaccess=1">E-learning</a>
+          <a class="t-external" href="https://diges.unicz.it/scarica_allegato/2247"><span data-it="Appelli">Exam dates</span></a>
+          <a class="t-external" href="https://diges.unicz.it/scarica_allegato/1970"><span data-it="Orario lezioni">Timetable</span></a>
+          <a class="t-external" href="https://diges.unicz.it/corso_studio/oapp/avvisi"><span data-it="Avvisi OAPP">OAPP notices</span></a>
+        </div>
+      </article>
+      <article class="t-entry">
+        <div class="t-course">
+          <div><h3 data-it="Economia del crimine">Economics of Crime</h3>
+            <p data-it="Scienze delle Investigazioni · III anno · II semestre">Investigation Sciences · Year 3 · Semester 2</p>
+            <p data-it="9 CFU · 54 ore, di cui 24 con Andrea Mosca">9 ECTS · 54 hours, including 24 with Andrea Mosca</p>
+          </div>
+          <a id="crime-syllabus" class="t-download" download href="teaching/economia-del-crimine-2026-27-en.pdf">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg><span data-it="Scarica syllabus">Download syllabus</span> <small data-it="PDF · IT">PDF · EN</small>
+          </a>
+        </div>
+        <div class="t-links">
+          <details>
+            <summary><span data-it="Esame e testi">Exam &amp; reading</span></summary>
+            <div class="t-detail">
+              <p data-it="Il corso si svolge in italiano dal 10 marzo al 27 maggio 2027. Zachary Porreca tiene il primo modulo (30 ore) e Andrea Mosca il secondo (24 ore).">The course is taught in Italian from 10 March to 27 May 2027. Zachary Porreca teaches the first module (30 hours) and Andrea Mosca the second (24 hours).</p>
+              <p data-it="Sono previste due prove scritte a scelta multipla, una per modulo. Con almeno 18/30 in entrambe, il voto è la media dei due risultati. In alternativa, è previsto un esame scritto a scelta multipla sull’intero programma.">There are two multiple-choice tests, one per module. If both marks are at least 18/30, the final grade is their average. Alternatively, students can take a final multiple-choice exam on the entire syllabus.</p>
+              <p><span data-it="Modulo I">Module I</span> · Gianmarco Daniele, <i lang="it">Piccolo manuale di economia del crimine. Come i dati aiutano a capire e contrastare il crimine</i>, v. 1.7, 2026.</p>
+              <p data-it="Le letture del secondo modulo saranno comunicate attraverso i canali ufficiali del corso.">Reading for the second module will be announced through the official course channels.</p>
+              <a href="teaching/economia-del-crimine-2026-27-it.pdf" download lang="it">Syllabus italiano (PDF)</a> ·
+              <a href="teaching/economia-del-crimine-2026-27-en.pdf" download lang="en">English syllabus (PDF)</a>
+            </div>
+          </details>
+          <a class="t-external" href="https://elearning.unicz.it/course/view.php?id=6448&amp;titleaccess=1">E-learning</a>
+          <a class="t-external" href="https://diges.unicz.it/corso_studio/scienze_investigazioni#calendario_esami"><span data-it="Appelli">Exam dates</span></a>
+          <a class="t-external" href="https://diges.unicz.it/scarica_allegato/1969#page=3"><span data-it="Orario lezioni">Timetable</span></a>
+          <a class="t-external" href="https://diges.unicz.it/corso_studio/scienze_investigazioni/avvisi"><span data-it="Avvisi del corso">Course notices</span></a>
+        </div>
+      </article>
+      <div class="t-receive">
+        <div><h2 data-it="Ricevimento">Office hours</h2>
+          <p data-it="Venerdì, 10–11. Per concordare un incontro scrivi prima via email.">Fridays, 10–11 am. Please arrange a meeting by email.</p>
+        </div>
+        <a href="mailto:andrea.mosca@unicz.it">andrea.mosca@unicz.it</a>
+      </div>
+      <details class="t-archive">
+        <summary><span data-it="Anni accademici precedenti">Previous academic years</span></summary>
+        <h3 data-it="Economia del crimine">Economics of Crime</h3>
+        <ul>
+          <li>2025/26 · <span data-it="Titolare, 54 ore">Sole lecturer, 54 hours</span></li>
+          <li>2024/25 · <span data-it="Contitolare, 24 ore">Co-lecturer, 24 hours</span></li>
+          <li>2023/24 · <span data-it="Contitolare, 24 ore">Co-lecturer, 24 hours</span></li>
+        </ul>
+      </details>
     </div>
   </section>
 
   <!-- ══ CONTACTS ══ -->
   <section class="page" id="page-contacts">
-    <h1>Contacts</h1>
-    <p style="font-size:0.92rem; color:var(--ink-light); margin-bottom:1.5rem;">
+    <h1 data-it="Contatti">Contacts</h1>
+    <p style="font-size:0.92rem; color:var(--ink-light); margin-bottom:1.5rem;" data-it="Studenti, colleghi e professionisti che si occupano di politiche pubbliche possono contattarmi a questi indirizzi.">
       I welcome inquiries from students, collaborators and policy practitioners.
     </p>
     <div class="contact-grid">
-      <span class="contact-label">Emails</span>
+      <span class="contact-label" data-it="Email">Emails</span>
       <span>
         <a href="mailto:andrea.mosca@uniba.it">andrea.mosca@uniba.it</a><br>
         <a href="mailto:andrea.mosca@unicz.it">andrea.mosca@unicz.it</a>
       </span>
 
-      <span class="contact-label">Address</span>
-      <span>Department of Economics and Finance<br>University of Bari Aldo Moro<br>Largo Abbazia Santa Scolastica 53, 70124 Bari, Italy</span>
+      <span class="contact-label" data-it="Indirizzo">Address</span>
+      <span><span data-it="Dipartimento di Economia e Finanza">Department of Economics and Finance</span><br><span data-it="Università degli Studi di Bari Aldo Moro">University of Bari Aldo Moro</span><br><span data-it="Largo Abbazia Santa Scolastica 53, 70124 Bari, Italia">Largo Abbazia Santa Scolastica 53, 70124 Bari, Italy</span></span>
 
       <span class="contact-label">Scholar</span>
-      <span><a href="https://scholar.google.com/citations?user=EOe9By8AAAAJ&hl=en" target="_blank">Google Scholar profile</a></span>
+      <span><a href="https://scholar.google.com/citations?user=EOe9By8AAAAJ&hl=en" target="_blank" data-it="Profilo Google Scholar">Google Scholar profile</a></span>
 
       <span class="contact-label">CV</span>
-      <span><a href="https://drive.google.com/file/d/1Lh_DwLGSs20EGjxqEp0UE5EedWyr7Ozu/view?usp=sharing" target="_blank">Download PDF</a></span>
+      <span><a href="https://drive.google.com/file/d/1Lh_DwLGSs20EGjxqEp0UE5EedWyr7Ozu/view?usp=sharing" target="_blank" data-it="Scarica PDF">Download PDF</a></span>
     </div>
   </section>
 
   <section class="page" id="page-topics" aria-labelledby="topic-heading">
     <h1 id="topic-heading"></h1>
-    <div class="topic-links" role="group" aria-label="Research interests"></div>
+    <div class="topic-links" role="group" aria-label="Research interests" data-it-aria-label="Interessi di ricerca"></div>
     <div id="topic-results"></div>
   </section>
 
 </main>
+
+<template id="paper-search">
+  <div class="find-bar">
+    <button type="button" aria-expanded="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+      <span data-it="Cerca un lavoro">Find a paper</span>
+    </button>
+  </div>
+  <div class="find-panel" hidden>
+    <form role="search" aria-label="Publications and research" data-it-aria-label="Pubblicazioni e ricerca">
+      <input type="search" aria-label="Search by title, author, journal or year" data-it-aria-label="Cerca per titolo, autore, rivista o anno"
+             placeholder="Title, author, journal or year" data-it-placeholder="Titolo, autore, rivista o anno" autocomplete="off" enterkeyhint="search">
+      <button type="button" data-it="Chiudi">Close</button>
+    </form>
+    <p role="status" aria-atomic="true"></p>
+    <ol></ol>
+  </div>
+</template>
 
 <script>
 const citations = {
@@ -901,6 +1026,112 @@ const topics = byId('page-topics');
 const topicLinks = topics.querySelector('.topic-links');
 const works = [...document.querySelectorAll('.pub-item')];
 const pageNames = ['home', 'publications', 'research', 'teaching', 'contacts'];
+
+// Keep the same page, open panels and URL fragments when switching languages.
+function preferredLanguage() {
+  const requested = new URLSearchParams(location.search).get('lang');
+  if (['it','en'].includes(requested)) return requested;
+  try {
+    const saved = localStorage.getItem('site-language');
+    if (['it','en'].includes(saved)) return saved;
+  } catch {}
+  return navigator.language?.startsWith('it') ? 'it' : 'en';
+}
+let language = preferredLanguage();
+const translate = (en, it) => language === 'it' ? it : en;
+const languageControls = document.querySelectorAll('[data-language]');
+const languageChanges = [];
+function initLanguage() {
+  const labels = [...document.querySelectorAll('[data-it]')].map(el => [el, el.textContent, el.dataset.it]);
+  const attributes = [];
+  for (const key of ['aria-label','placeholder','title','content']) {
+    for (const el of document.querySelectorAll('[data-it-'+key+']')) {
+      attributes.push([el, key, el.getAttribute(key), el.getAttribute('data-it-'+key)]);
+    }
+  }
+  function applyLanguage() {
+    document.documentElement.lang = language;
+    for (const [el, en, it] of labels) el.textContent = translate(en, it);
+    for (const [el, key, en, it] of attributes) el.setAttribute(key, translate(en, it));
+    for (const button of languageControls) button.setAttribute('aria-pressed', String(button.dataset.language === language));
+    byId('crime-syllabus').href = 'teaching/economia-del-crimine-2026-27-' + language + '.pdf';
+    renderTeaching();
+    for (const fn of languageChanges) fn();
+  }
+  applyLanguage();
+  for (const button of languageControls) button.addEventListener('click', () => {
+    if (language === button.dataset.language) return;
+    const current = main.querySelector('.page.active');
+    const anchor = [...current.querySelectorAll('h1,h2,.pub-item,.t-entry')].find(el => el.getBoundingClientRect().bottom > (mobile.matches ? 65 : 0));
+    const oldTop = anchor?.getBoundingClientRect().top;
+    language = button.dataset.language;
+    try { localStorage.setItem('site-language', language); } catch {}
+    if (location.protocol !== 'file:') {
+      const url = new URL(location.href);
+      url.searchParams.set('lang', language);
+      history.replaceState(history.state, '', url.href);
+    }
+    applyLanguage();
+    const topic = [...topicLinks.children].find(link => link.hash === location.hash);
+    if (topic) renderTopic(topic);
+    updatePageTitle();
+    if (anchor && scrollY > 0) window.scrollBy({top:anchor.getBoundingClientRect().top-oldTop, behavior:'instant'});
+  });
+}
+
+function updatePageTitle() {
+  const key = location.hash.slice(1);
+  const section = researchSections.find(([slug, id]) => key === slug || key === id);
+  const work = key.startsWith('paper/') ? byId('work-' + key.slice(6)) : null;
+  const page = main.querySelector('.page.active');
+  const label = work?.querySelector('.pub-title').textContent.trim() ||
+    (section && byId(section[1]).textContent.trim()) || page.querySelector('h1').textContent;
+  document.title = page.id === 'page-home' ? translate('Andrea Mosca · Economist','Andrea Mosca · Economista') : label + ' · Andrea Mosca';
+}
+
+// Official DiGES OAPP timetable, year II, attachment 2247. All dates use Italian local time.
+const examDates = ['2027-01-14','2027-02-02','2027-04-13','2027-06-16','2027-07-14','2027-09-08',
+  '2027-10-13','2027-12-10','2028-01-19','2028-02-09','2028-04-12'];
+const romeDay = () => new Intl.DateTimeFormat('sv-SE', { timeZone:'Europe/Rome' }).format(new Date());
+let lastTeachingDay;
+function renderTeaching() {
+  const today = romeDay();
+  lastTeachingDay = today;
+  for (const el of document.querySelectorAll('#t-info [data-until]')) el.hidden = el.dataset.until < today;
+  const notice = byId('exam-notice');
+  const dates = examDates.filter(day => day >= today);
+  notice.hidden = !dates.length;
+  if (!dates.length) return;
+  const fmt = (day, options) => new Date(day+'T12:00:00Z').toLocaleDateString(translate('en-GB','it-IT'),
+    {...options, timeZone:'Europe/Rome'});
+  const next = dates[0];
+  notice.querySelector('time').dateTime = next;
+  notice.querySelector('.t-day').textContent = next.slice(-2);
+  notice.querySelector('.t-month').textContent = fmt(next, {month:'short',year:'numeric'}).replace('.', '');
+  notice.querySelector('.t-hour').textContent = fmt(next,{weekday:'long'}) + translate(' · 10 am',' · ore 10:00');
+  const list = byId('t-dates').querySelector('ul');
+  list.replaceChildren();
+  for (const day of dates.slice(1)) {
+    const li = document.createElement('li');
+    const time = document.createElement('time');
+    time.dateTime = day;
+    time.textContent = fmt(day,{day:'numeric', month:'long', year:'numeric'}) + translate(' · 10 am',' · ore 10:00');
+    li.append(time);
+    list.append(li);
+  }
+  notice.querySelector('.t-more').hidden = dates.length < 2;
+}
+document.querySelector('.t-more').addEventListener('click', e => {
+  const expanded = byId('t-dates').hidden;
+  byId('t-dates').hidden = !expanded;
+  e.currentTarget.querySelector('.t-sign').textContent = expanded ? '−' : '+';
+  e.currentTarget.setAttribute('aria-expanded', String(expanded));
+});
+function refreshTeaching() {
+  if (!document.hidden && lastTeachingDay !== romeDay()) renderTeaching();
+}
+document.addEventListener('visibilitychange', refreshTeaching);
+setInterval(refreshTeaching, 60000);
 
 function setMenu(open) {
   open = mobile.matches && open;
@@ -948,7 +1179,8 @@ function buildCitation(box, slug, title) {
   const link = document.createElement('a');
   link.href = 'data:application/x-bibtex;charset=utf-8,' + encodeURIComponent(bib);
   link.download = slug + '.bib';
-  link.textContent = 'Download BibTeX';
+  link.textContent = translate('Download BibTeX', 'Scarica BibTeX');
+  languageChanges.push(() => { link.textContent = translate('Download BibTeX', 'Scarica BibTeX'); });
   box.append(' ', link);
 }
 
@@ -1001,6 +1233,93 @@ function renderTopic(active) {
   }
 }
 
+// One local index covers both sections. Queries never leave the browser.
+function initPaperSearch() {
+  const clean = value => value.normalize('NFKD').replace(/\p{M}/gu, '').replace(/ı/g, 'i')
+    .toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+
+  function buildIndex() { return works.map(work => {
+    const title = work.querySelector('.pub-title');
+    const section = work.closest('.page').querySelector('h1').textContent;
+    const info = ['.pub-authors', '.pub-meta'].map(key => work.querySelector(key)?.textContent.trim())
+      .filter(Boolean).join(' · ');
+    const ref = citations[work.id.slice(5)];
+    const keywords = [title.textContent, info, 'Andrea Mosca', ref?.author, ref?.year, ref?.doi, ref?.journal,
+      work.querySelector('.badge-rr')?.textContent].join(' ');
+    return { title, section, info, key: clean(keywords) };
+  }); }
+  let index = buildIndex();
+  languageChanges.push(() => { index = buildIndex(); });
+
+  for (const name of ['publications', 'research']) {
+    const heading = byId('page-' + name).querySelector('h1');
+    const fragment = byId('paper-search').content.cloneNode(true);
+    const bar = fragment.querySelector('.find-bar');
+    const toggle = bar.querySelector('button');
+    const panel = fragment.querySelector('.find-panel');
+    const field = panel.querySelector('input');
+    const list = panel.querySelector('ol');
+    const status = panel.querySelector('[role="status"]');
+    panel.id = 'search-' + name;
+    toggle.setAttribute('aria-controls', panel.id);
+    heading.before(fragment);
+    bar.prepend(heading);
+
+    function update() {
+      const words = clean(field.value).split(' ').filter(Boolean);
+      list.replaceChildren();
+      if (!words.length) {
+        status.textContent = translate('Search all ' + index.length + ' works in Publications and Research.', 'Cerca tra i ' + index.length + ' lavori in Pubblicazioni e Ricerca.');
+        return;
+      }
+      const matches = index.filter(entry => words.every(word => entry.key.includes(word)));
+      status.textContent = matches.length
+        ? matches.length + translate(matches.length === 1 ? ' match' : ' matches', matches.length === 1 ? ' risultato' : ' risultati') + translate(' across Publications and Research',' in Pubblicazioni e Ricerca')
+        : translate('No matches. Try another name or keyword.', 'Nessun risultato. Prova con un altro nome o termine.');
+      for (const {title, section, info} of matches) {
+        const item = document.createElement('li');
+        const link = document.createElement('a');
+        const detail = document.createElement('small');
+        link.href = title.hash;
+        link.textContent = title.textContent;
+        link.translate = false;
+        detail.textContent = info ? section + ' · ' + info : section;
+        item.append(link, detail);
+        list.append(item);
+      }
+    }
+
+    languageChanges.push(() => { if (!panel.hidden) update(); });
+    function setOpen(open, focus = true) {
+      panel.hidden = !open;
+      toggle.setAttribute('aria-expanded', String(open));
+      if (open) update();
+      if (focus) (open ? field : toggle).focus();
+    }
+    toggle.addEventListener('click', () => setOpen(panel.hidden));
+    field.addEventListener('input', update);
+    panel.querySelector('button').addEventListener('click', () => setOpen(false));
+    panel.addEventListener('keydown', event => {
+      if (event.key === 'Escape') {
+        event.preventDefault();
+        setOpen(false);
+      }
+    });
+    panel.querySelector('form').addEventListener('submit', event => {
+      event.preventDefault();
+      list.querySelector('a')?.click();
+    });
+    list.addEventListener('click', event => {
+      if (event.target.closest('a') && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) {
+        setOpen(false, false);
+      }
+    });
+    // Close before the router measures the next paper's position.
+    window.addEventListener('hashchange', () => setOpen(false, false));
+  }
+}
+initPaperSearch();
+
 // Native links create one history entry each and remain usable in new tabs.
 const researchSections = [
   ['working', 'working-anchor', 'nav-working'],
@@ -1021,6 +1340,7 @@ function route(event) {
     page = 'topics';
   }
   setMenu(false);
+  if (page === 'teaching') refreshTeaching();
   const current = byId('page-' + page);
   for (const el of main.querySelectorAll('.page')) el.classList.toggle('active', el === current);
   for (const link of sidebar.querySelectorAll('li a')) {
@@ -1034,8 +1354,7 @@ function route(event) {
   if (button) setAbstract(button, true);
   const target = work || (section && byId(section[1]));
   const heading = current.querySelector('h1');
-  document.title = page === 'home' ? 'Andrea Mosca · Economist'
-    : (work?.querySelector('.pub-title').textContent.trim() || target?.textContent.trim() || heading.textContent) + ' · Andrea Mosca';
+  updatePageTitle();
   if (event) {
     const focus = work?.querySelector('.pub-title') || target || heading;
     if (!focus.matches('a')) focus.tabIndex = -1;
@@ -1068,9 +1387,9 @@ function initNews() {
   const panel = document.getElementById('news-info');
   const trigger = box.querySelector('.news-trigger');
   const date = trigger.querySelector('time');
-  const displayDate = new Intl.DateTimeFormat('en-GB', {
+  const displayDate = when => new Intl.DateTimeFormat(translate('en-GB','it-IT'), {
     day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC'
-  });
+  }).format(new Date(when));
   // Compare ISO calendar dates in Italy, regardless of the visitor's time zone.
   const today = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Rome' }).format(new Date());
   const events = Array.from(panel.children)
@@ -1094,7 +1413,7 @@ function initNews() {
 
   function setPaused(value) {
     paused = value;
-    const label = paused ? 'Play news rotation' : 'Pause news rotation';
+    const label = paused ? translate('Play news rotation','Riprendi lo scorrimento') : translate('Pause news rotation','Pausa scorrimento');
     rotation.setAttribute('aria-label', label);
     rotation.title = label;
     rotation.querySelector('path').setAttribute('d', paused ? 'M7 5l11 7-11 7Z' : 'M9 5v14M15 5v14');
@@ -1106,9 +1425,9 @@ function initNews() {
     events.forEach((item, i) => { item.hidden = i !== index; });
     const { when, event } = events[index].dataset;
     date.dateTime = when;
-    date.textContent = displayDate.format(new Date(when));
+    date.textContent = displayDate(when);
     title.setAttribute('aria-live', automatic ? 'off' : 'polite');
-    title.textContent = event;
+    title.textContent = translate(event, events[index].dataset.eventIt || event);
     box.querySelector('.counter').textContent = (index + 1) + ' / ' + events.length;
     scheduleRotation();
   }
@@ -1118,6 +1437,7 @@ function initNews() {
     scheduleRotation();
   }
 
+  languageChanges.push(() => { show(index); setPaused(paused); });
   show(0);
   box.querySelector('.news-ctrl').hidden = events.length < 2;
   box.hidden = false;
@@ -1166,6 +1486,7 @@ function initNews() {
   }, { passive: false });
 }
 
+initLanguage();
 initNews();
 route();
 </script>
