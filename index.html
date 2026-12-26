@@ -72,6 +72,9 @@
           <svg class="caret" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg>
         </button>
         <div class="news-ctrl">
+          <button type="button" aria-label="Pause news rotation" id="toggle-rotation">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5v14M15 5v14"/></svg>
+          </button>
           <button type="button" aria-label="Previous event" id="prev-event">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg>
           </button>
@@ -842,24 +845,56 @@ function initNews() {
     .sort((a, b) => a.dataset.when.localeCompare(b.dataset.when));
   if (!events.length) return;
 
+  const home = document.getElementById('page-home');
+  const title = trigger.querySelector('.headline-title');
+  const rotation = document.getElementById('toggle-rotation');
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  let paused = reducedMotion.matches;
+  let timer;
   let index = 0;
-  function show(position) {
+
+  function scheduleRotation() {
+    clearTimeout(timer);
+    if (events.length < 2 || paused || !panel.hidden || document.hidden || !home.classList.contains('active')) return;
+    timer = setTimeout(() => show(index + 1, true), 5000);
+  }
+
+  function setPaused(value) {
+    paused = value;
+    const label = paused ? 'Play news rotation' : 'Pause news rotation';
+    rotation.setAttribute('aria-label', label);
+    rotation.title = label;
+    rotation.querySelector('path').setAttribute('d', paused ? 'M7 5l11 7-11 7Z' : 'M9 5v14M15 5v14');
+    scheduleRotation();
+  }
+
+  function show(position, automatic = false) {
     index = (position + events.length) % events.length;
     events.forEach((item, i) => { item.hidden = i !== index; });
     const { when, event } = events[index].dataset;
     date.dateTime = when;
     date.textContent = displayDate.format(new Date(when));
-    trigger.querySelector('.headline-title').textContent = event;
+    title.setAttribute('aria-live', automatic ? 'off' : 'polite');
+    title.textContent = event;
     box.querySelector('.counter').textContent = (index + 1) + ' / ' + events.length;
+    scheduleRotation();
   }
   function expand(open) {
     trigger.setAttribute('aria-expanded', String(open));
     panel.hidden = !open;
+    scheduleRotation();
   }
 
   show(0);
   box.querySelector('.news-ctrl').hidden = events.length < 2;
   box.hidden = false;
+  if (events.length > 1) {
+    setPaused(paused);
+    rotation.addEventListener('click', () => setPaused(!paused));
+    reducedMotion.addEventListener('change', () => setPaused(reducedMotion.matches));
+    document.addEventListener('visibilitychange', scheduleRotation);
+    new MutationObserver(scheduleRotation).observe(home, { attributes: true, attributeFilter: ['class'] });
+  }
   trigger.addEventListener('click', () => expand(panel.hidden));
   document.getElementById('prev-event').addEventListener('click', () => show(index - 1));
   document.getElementById('next-event').addEventListener('click', () => show(index + 1));
@@ -877,10 +912,15 @@ function initNews() {
 
   let start;
   box.addEventListener('touchstart', e => {
+    clearTimeout(timer);
     start = e.touches.length === 1 ? e.touches[0] : null;
   }, { passive: true });
-  box.addEventListener('touchcancel', () => { start = null; });
+  box.addEventListener('touchcancel', () => {
+    start = null;
+    scheduleRotation();
+  });
   box.addEventListener('touchend', e => {
+    scheduleRotation();
     if (!start || events.length < 2) return;
     const end = e.changedTouches[0];
     const dx = end.clientX - start.clientX;
