@@ -24,7 +24,7 @@
   <meta name="twitter:title" content="Andrea Mosca · Economist">
   <meta name="twitter:description" content="Andrea Mosca, economist at the University of Bari Aldo Moro. Research on political economy, public economics and gender-based violence.">
   <meta name="twitter:image" content="https://andreamosca.eu/andrea-mosca.png?v=petrolio">
-  <link rel="stylesheet" href="style.css?v=20261226-bilingue">
+  <link rel="stylesheet" href="style.css?v=20261226-research-results">
 </head>
 <body>
 
@@ -681,8 +681,6 @@
     
 
 
-
-
     <!-- WP4: Soccer matches & IPV -->
     <div class="pub-item" id="work-soccer-and-intimate-partner-violence" data-topics="gender-based-violence">
       <div class="pub-title-row">
@@ -981,6 +979,11 @@
 
 </main>
 
+<dialog id="figure-viewer" aria-labelledby="figure-heading">
+  <div class="viewer-heading"><h2 id="figure-heading"></h2><form method="dialog"><button type="submit" data-it="Chiudi" autofocus>Close</button></form></div>
+  <div class="viewer-content"><button class="zoom-image" type="button" aria-label="Zoom" aria-pressed="false"><img alt=""></button></div>
+</dialog>
+
 <template id="paper-search">
   <div class="find-bar">
     <button type="button" aria-expanded="false">
@@ -1040,7 +1043,7 @@ const languageChanges = [];
 function initLanguage() {
   const labels = [...document.querySelectorAll('[data-it]')].map(el => [el, el.textContent, el.dataset.it]);
   const attributes = [];
-  for (const key of ['aria-label','placeholder','title','content']) {
+  for (const key of ['aria-label','placeholder','title','content','alt']) {
     for (const el of document.querySelectorAll('[data-it-'+key+']')) {
       attributes.push([el, key, el.getAttribute(key), el.getAttribute('data-it-'+key)]);
     }
@@ -1236,91 +1239,302 @@ function renderTopic(active) {
 }
 
 // One local index covers both sections. Queries never leave the browser.
-function initPaperSearch() {
-  const clean = value => value.normalize('NFKD').replace(/\p{M}/gu, '').replace(/ı/g, 'i')
-    .toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+// Links between works are editorial choices. Titles and citations come from the original records.
+const relatedWork = {
+  'women-at-the-helm': ['tax-cuts-and-tax-compliance','budget-forecast-errors'],
+  'voting-after-gendered-shocks': ['political-economy-of-femicides','help-seeking'],
+  'tax-cuts-and-tax-compliance': ['women-at-the-helm','budget-forecast-errors'],
+  'help-seeking': ['soccer-and-intimate-partner-violence','work-against-violence'],
+  'budget-forecast-errors': ['running-a-tight-ship','women-at-the-helm'],
+  'environmental-risk-and-inequality': ['natural-hazards-and-inequality','ethnic-minorities-and-inequality'],
+  'ethnic-minorities-and-inequality': ['environmental-risk-and-inequality','female-representation-and-inequality'],
+  'priming-student-identity': ['identity-and-disciplinary-gaps','war-identity-and-referee-bias'],
+  'identity-and-disciplinary-gaps': ['war-identity-and-referee-bias','home-advantage'],
+  'war-identity-and-referee-bias': ['identity-and-disciplinary-gaps','home-advantage'],
+  'home-advantage': ['identity-and-disciplinary-gaps','war-identity-and-referee-bias'],
+  'university-court-proximity': ['help-seeking'],
+  'reddito-di-liberta': ['pathways-out-of-violence','work-against-violence'],
+  'running-a-tight-ship': ['budget-forecast-errors','women-at-the-helm'],
+  'political-economy-of-femicides': ['voting-after-gendered-shocks','help-seeking'],
+  'soccer-and-intimate-partner-violence': ['help-seeking','work-against-violence'],
+  'finance-and-sustainability': ['environmental-risk-and-inequality','women-at-the-helm'],
+  'natural-hazards-and-inequality': ['environmental-risk-and-inequality','ethnic-minorities-and-inequality'],
+  'pathways-out-of-violence': ['reddito-di-liberta','work-against-violence'],
+  'female-representation-and-inequality': ['budget-forecast-errors','ethnic-minorities-and-inequality'],
+  'work-against-violence': ['pathways-out-of-violence','help-seeking']
+};
 
-  function buildIndex() { return works.map(work => {
-    const title = work.querySelector('.pub-title');
-    const section = work.closest('.page').querySelector('h1').textContent;
-    const info = ['.pub-authors', '.pub-meta'].map(key => work.querySelector(key)?.textContent.trim())
-      .filter(Boolean).join(' · ');
-    const ref = citations[work.id.slice(5)];
-    const keywords = [title.textContent, info, 'Andrea Mosca', ref?.author, ref?.year, ref?.doi, ref?.journal,
-      work.querySelector('.badge-rr')?.textContent].join(' ');
-    return { title, section, info, key: clean(keywords) };
-  }); }
-  let index = buildIndex();
-  languageChanges.push(() => { index = buildIndex(); });
+// Each item has a separate rights check. The two Elsevier JPEGs are unmodified.
+const excerpts = {
+  'budget-forecast-errors': {
+    id:'Fig. 3', file:'results/budget-forecast-errors-fig3.jpg',
+    en:'Estimates suggest more accurate spending and revenue forecasts from the third year after the first election with gender quotas.',
+    it:'Dal terzo anno dopo la prima elezione con le quote di genere, le stime suggeriscono previsioni più accurate sia per le spese sia per le entrate.',
+    altEn:'Event study of absolute forecast errors in expenditure (A) and revenue (B). The horizontal axis measures years relative to the first election with quotas. Negative estimates indicate smaller errors.',
+    altIt:'Studio di evento sugli errori assoluti nelle previsioni di spesa (A) e di entrata (B). Gli anni sono misurati rispetto alla prima elezione con le quote. Le stime negative indicano errori più contenuti.'
+  },
+  'help-seeking': {
+    id:'Fig. 4', file:'results/help-seeking-fig4.jpg',
+    en:'The rise in help-seeking linked to greater female political representation is concentrated in municipalities closer to anti-violence centres.',
+    it:'L’aumento delle richieste di aiuto legato a una maggiore rappresentanza politica femminile si concentra nei comuni più vicini ai centri antiviolenza.',
+    altEn:'Estimates for municipalities within 10 to 100 km of anti-violence centres. Panel A shows two-stage least squares estimates with 95% confidence intervals. The estimated effect is relatively stable for radii of 25 to 50 km and weakens beyond 50 km. Panel B shows the first-stage F-statistic.',
+    altIt:'Stime per i comuni compresi in raggi da 10 a 100 km dai centri antiviolenza. Il pannello A mostra le stime a due stadi con intervalli di confidenza al 95%. L’effetto stimato resta relativamente stabile per raggi tra 25 e 50 km e si attenua oltre i 50 km. Il pannello B mostra la statistica F del primo stadio.'
+  },
+  'tax-cuts-and-tax-compliance': {
+    id:'Tab. 3', en:'Waste tax compliance rose by an estimated 6.4% on average in municipalities that received the tax cut.', it:'Nei comuni che hanno beneficiato della riduzione della tassa sui rifiuti, l’aumento medio stimato dell’adempimento fiscale è del 6,4%.'
+  }
+};
 
-  for (const name of ['publications', 'research']) {
-    const heading = byId('page-' + name).querySelector('h1');
-    const fragment = byId('paper-search').content.cloneNode(true);
-    const bar = fragment.querySelector('.find-bar');
-    const toggle = bar.querySelector('button');
-    const panel = fragment.querySelector('.find-panel');
-    const field = panel.querySelector('input');
-    const list = panel.querySelector('ol');
-    const status = panel.querySelector('[role="status"]');
-    panel.id = 'search-' + name;
-    toggle.setAttribute('aria-controls', panel.id);
-    heading.before(fragment);
-    bar.prepend(heading);
+function dual(en,it) {
+  const el=document.createElement('span');
+  el.textContent=en;
+  el.dataset.it=it;
+  return el;
+}
+function taxTable() {
+  const div=document.createElement('div');
+  div.className='tax-results';
+  div.innerHTML=`
+    <div tabindex="0" role="region" aria-label="Table 3" data-it-aria-label="Tabella 3" class="tax-scroll">
+      <table lang="en" translate="no">
+        <caption>Table 3. Staggered DiD analysis: waste tax</caption>
+        <thead>
+          <tr><th scope="col" rowspan="2">Waste tax compliance</th><th scope="colgroup" colspan="3">Partially aggregated</th><th scope="col" rowspan="2">Single<br>parameters</th></tr>
+          <tr><th scope="col"><i>g</i> = 2016</th><th scope="col"><i>g</i> = 2017</th><th scope="col"><i>g</i> = 2018</th></tr>
+        </thead>
+        <tbody>
+          <tr class="pooled"><th scope="row">ATT (<i>g</i>, <i>t</i>)</th><td></td><td></td><td></td><td>0.064<sup>***</sup><small>(0.02)</small></td></tr>
+          <tr class="by-cohort"><th scope="row">Group-specific effects</th><td data-cohort="2016">0.079<sup>***</sup><small>(0.02)</small></td><td data-cohort="2017">0.047<small>(0.07)</small></td><td data-cohort="2018">−0.032<small>(0.04)</small></td><td></td></tr>
+          <tr><th scope="row">Pre-trend test</th><td colspan="4">χ² = 8.900 &nbsp; · &nbsp; <i>p</i> = 0.447</td></tr>
+          <tr><th scope="row">Controls</th><td colspan="4">Yes</td></tr>
+          <tr><th scope="row">Year effects</th><td colspan="4">Yes</td></tr>
+          <tr><th scope="row">Municipality effects</th><td colspan="4">Yes</td></tr>
+          <tr><th scope="row">Observations</th><td colspan="4">976</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p data-it="Errori standard bootstrap raggruppati per comune tra parentesi. *** indica significatività all’1%.">Bootstrapped standard errors clustered by municipality in parentheses. *** indicates significance at the 1% level.</p>`;
+  return div;
+}
+function resultPanel(work,slug,entry) {
+  const ref=citations[slug];
+  const box=document.createElement('figure');
+  box.className='evidence';
+  const heading=document.createElement('figcaption');
+  heading.append(dual(entry.en,entry.it));
+  box.append(heading);
+  if(entry.file) {
+    const preview=document.createElement('button');
+    preview.type='button';
+    preview.className='figure-button';
+    preview.setAttribute('aria-haspopup','dialog');
+    const chart=document.createElement('img');
+    chart.alt=entry.altEn;
+    chart.dataset.itAlt=entry.altIt;
+    chart.loading='lazy';
+    chart.src=entry.file;
+    preview.append(chart,dual('Enlarge figure ↗','Ingrandisci figura ↗'));
+    preview.addEventListener('click',()=>{
+      const dialog=byId('figure-viewer');
+      const full=dialog.querySelector('img');
+      full.src=chart.src;
+      full.alt=chart.alt;
+      dialog.querySelector('h2').textContent=entry.id+' · '+heading.textContent;
+      dialog.querySelector('.zoom-image').setAttribute('aria-pressed','false');
+      dialog.querySelector('.viewer-content').scrollTo(0,0);
+      dialog.showModal();
+    });
+    box.append(preview);
+  } else box.append(taxTable());
+  const credit=document.createElement('p');
+  credit.className='result-credit';
+  const authors=ref.author.split(' and ').map(name=>name.split(', ').reverse().join(' ')).join(', ');
+  const article=document.createElement('a');
+  article.href='https://doi.org/'+ref.doi;
+  article.textContent=work.querySelector('.pub-title').textContent.trim();
+  article.translate=false;
+  const license=document.createElement('a');
+  license.href='https://creativecommons.org/licenses/by/4.0/';
+  license.textContent='CC BY 4.0';
+  credit.append(entry.id+' · © '+ref.year+' '+authors+'. ', article, '. '+ref.journal+', '+ref.volume+', '+ref.pages.replace('-','–')+'. ', license, ' · ',
+    entry.file ? dual('Original figure, unchanged.','Figura originale invariata.') :
+    dual('Table reformatted for the web. All values unchanged.','Tabella adattata al web. Valori invariati.'));
+  box.append(credit);
+  return box;
+}
 
-    function update() {
-      const words = clean(field.value).split(' ').filter(Boolean);
-      list.replaceChildren();
-      if (!words.length) {
-        status.textContent = translate('Search all ' + index.length + ' works in Publications and Research.', 'Cerca tra i ' + index.length + ' lavori in Pubblicazioni e Ricerca.');
-        return;
-      }
-      const matches = index.filter(entry => words.every(word => entry.key.includes(word)));
-      status.textContent = matches.length
-        ? matches.length + translate(matches.length === 1 ? ' match' : ' matches', matches.length === 1 ? ' risultato' : ' risultati') + translate(' across Publications and Research',' in Pubblicazioni e Ricerca')
-        : translate('No matches. Try another name or keyword.', 'Nessun risultato. Prova con un altro nome o termine.');
-      for (const {title, section, info} of matches) {
-        const item = document.createElement('li');
-        const link = document.createElement('a');
-        const detail = document.createElement('small');
-        link.href = title.hash;
-        link.textContent = title.textContent;
-        link.translate = false;
-        detail.textContent = info ? section + ' · ' + info : section;
-        item.append(link, detail);
+function initResearchPanels(){
+  const dialog=byId('figure-viewer');
+  dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});
+  const zoom=dialog.querySelector('.zoom-image');
+  zoom.addEventListener('click',()=>{
+    zoom.setAttribute('aria-pressed',String(zoom.getAttribute('aria-pressed')!=='true'));
+    if(zoom.getAttribute('aria-pressed')==='false')dialog.querySelector('.viewer-content').scrollTo(0,0);
+  });
+  for(const work of works) {
+    const slug=work.id.slice(5);
+    const group=relatedWork[slug];
+    const entry=excerpts[slug];
+    if(!group?.length && !entry)continue;
+    let actions=work.querySelector('.paper-actions');
+    if(!actions){
+      actions=document.createElement('div');
+      actions.className='paper-actions';
+      work.append(actions);
+    }
+    const panels=document.createElement('div');
+    panels.className='research-panels';
+    actions.after(panels);
+    function addPanel(key,label,content) {
+      content.hidden=true;
+      content.id=key+'-'+slug;
+      const btn=document.createElement('button');
+      btn.type='button';
+      btn.className='disclose '+key+'-toggle';
+      btn.setAttribute('aria-expanded','false');
+      btn.setAttribute('aria-controls',content.id);
+      btn.append(label);
+      btn.addEventListener('click',()=>{
+        content.hidden=!content.hidden;
+        btn.setAttribute('aria-expanded',String(!content.hidden));
+      });
+      actions.append(btn);panels.append(content);
+    }
+    if(entry)addPanel('result',dual('Key result · '+entry.id,'Risultato · '+entry.id),resultPanel(work,slug,entry));
+    if(group?.length){
+      const list=document.createElement('ul');
+      list.className='related-list';
+      for(const to of group){
+        const paper=byId('work-'+to);
+        if(!paper||to===slug)continue;
+        const item=document.createElement('li');
+        const link=paper.querySelector('.pub-title').cloneNode(true);
+        link.removeAttribute('class');
+        item.append(link);
         list.append(item);
       }
+      if(list.children.length)addPanel('related',dual('Related research','Lavori collegati'),list);
     }
+  }
+}
+initResearchPanels();
 
-    languageChanges.push(() => { if (!panel.hidden) update(); });
-    function setOpen(open, focus = true) {
-      panel.hidden = !open;
-      toggle.setAttribute('aria-expanded', String(open));
-      if (open) update();
-      if (focus) (open ? field : toggle).focus();
+// Titles and abstracts stay in the original language. Both sets of keywords are searchable.
+const tags = {
+  'women-at-the-helm':'sindache sindaca elezioni comuni rifiuti tari imposte tributi riscossione raccolta ambiente finanza locale female mayors waste tax collection regression discontinuity',
+  'voting-after-gendered-shocks':'femminicidio femminicidi voto affluenza elezioni partecipazione politica violenza donne violence against women turnout parliamentary elections',
+  'tax-cuts-and-tax-compliance':'imposte tributi tasse rifiuti tari evasione adempimento fiscale comuni raccolta differenziata waste collection incentives',
+  'help-seeking':'violenza donne centri antiviolenza cav richiesta aiuto quote di genere rappresentanza femminile vittime support services help seeking anti violence centers gender quotas',
+  'budget-forecast-errors':'bilanci bilancio previsioni errori di previsione spese entrate comuni comunali amministrazioni pubbliche giunte assessore rappresentanza femminile quote di genere gender quotas municipal budgets fiscal forecasting local government',
+  'environmental-risk-and-inequality':'disuguaglianza reddito redditi rischio ambientale frane terremoti territorio ambiente clima comuni rischio sismico landslides earthquakes',
+  'ethnic-minorities-and-inequality':'disuguaglianza redditi minoranze etniche albanesi immigrazione migrazioni storia mezzogiorno immigration culture',
+  'priming-student-identity':'identità studenti esperimento test intelligenza istruzione studenti università randomised trial education',
+  'identity-and-disciplinary-gaps':'calcio cartellini sanzioni discriminazione identità arbitri sport uefa soccer red cards',
+  'war-identity-and-referee-bias':'calcio guerra identità arbitri russia ucraina russi ucraini sport discriminazione uefa soccer ukraine',
+  'home-advantage':'calcio femminile arbitri pubblico tifosi stadio vantaggio casa sport football attendance',
+  'university-court-proximity':'tribunali giustizia procedimenti durata università produttività tribunale legal proceedings courts',
+  'reddito-di-liberta':'sostegno economico donne violenza autonomia reddito trasferimenti inps vittime violence cash transfer support economic independence',
+  'running-a-tight-ship':'appalti pubblici gare acquisti pubblici affidamenti diretti comuni contratti amministrazioni pubbliche rappresentanza femminile quote di genere discrezionalità procurement contracts public tenders gender quotas',
+  'political-economy-of-femicides':'femminicidio femminicidi spesa pubblica locale sicurezza pubblica polizia locale immigrazione comuni elezioni violenza donne security spending migration',
+  'soccer-and-intimate-partner-violence':'calcio sport partite violenza domestica donne partner centri antiviolenza cav football abuse',
+  'finance-and-sustainability':'finanza sostenibile banche clima ambiente emissioni sostenibilità banking banks green',
+  'natural-hazards-and-inequality':'disuguaglianza redditi rischio ambientale ambiente territorio terremoti frane rischio sismico landslides earthquakes',
+  'pathways-out-of-violence':'reddito di libertà donne violenza autonomia economica trasferimenti indennità cash transfers gender based violence',
+  'female-representation-and-inequality':'rappresentanza femminile disuguaglianza reddito redditi donne politica distribuzione',
+  'work-against-violence':'lavoro violenza domestica donne incentivi occupazione cooperative sociali assunzioni indipendenza economica social cooperatives employment domestic abuse'
+};
+function initPaperSearch() {
+  const clean=s=>s.normalize('NFKD').replace(/\p{M}/gu,'').replace(/ı/g,'i').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+  const topics = [...document.querySelectorAll('.interests a')].map(a=>[a.hash.slice(7),a.textContent,a.dataset.it]);
+  topics.unshift(['','All','Tutti']);
+  const index = works.map(work=>{
+    const slug=work.id.slice(5);
+    const title=work.querySelector('.pub-title');
+    const groups=(work.dataset.topics||'').split(' ').filter(Boolean);
+    const ref=citations[slug];
+    const main=clean([title.textContent,work.querySelector('.pub-authors')?.textContent,
+      work.querySelector('.pub-meta')?.textContent,'Andrea Mosca',ref?.author,ref?.year,ref?.journal,ref?.doi,
+      work.querySelector('.badge-rr')?.textContent].join(' '));
+    const subjects=topics.filter(([t])=>groups.includes(t)).flat().join(' ');
+    return {work,slug,title,groups,main,extra:clean([tags[slug],subjects,work.querySelector('.abstract')?.textContent].join(' '))};
+  });
+  const samples=['bilanci','appalti','femminicidi','calcio'];
+  for(const name of ['publications','research']){
+    const heading=byId('page-'+name).querySelector('h1');
+    const fragment=byId('paper-search').content.cloneNode(true);
+    const bar=fragment.querySelector('.find-bar'),panel=fragment.querySelector('.find-panel');
+    const toggle=bar.querySelector('button'),form=panel.querySelector('form'),close=form.querySelector('button'),input=form.querySelector('input');
+    const status=panel.querySelector('[role=status]'),list=panel.querySelector('ol');
+    panel.id='search-'+name;
+    input.placeholder='Search in EN or IT';
+    input.dataset.itPlaceholder='Cerca in IT o EN';
+    input.setAttribute('aria-label','Find a paper in English or Italian');
+    input.dataset.itAriaLabel='Cerca un lavoro in inglese o italiano';
+    toggle.setAttribute('aria-controls',panel.id);
+    heading.before(fragment);bar.prepend(heading);
+    const tools=document.createElement('div');
+    tools.className='search-tools';
+    tools.innerHTML='<div class="filterrow" role="group" aria-label="Topic" data-it-aria-label="Tema"></div><div class="tryrow"><span data-it="Prova">Try Italian</span></div>';
+    form.after(tools);
+    let active='';
+    const filters=tools.querySelector('.filterrow'), examples=tools.querySelector('.tryrow');
+    function makeButton(box,txt,fn){
+      const btn=document.createElement('button');btn.type='button';btn.textContent=txt;
+      btn.addEventListener('click',fn);box.append(btn);return btn;
     }
-    toggle.addEventListener('click', () => setOpen(panel.hidden));
-    field.addEventListener('input', update);
-    panel.querySelector('button').addEventListener('click', () => setOpen(false));
-    panel.addEventListener('keydown', event => {
-      if (event.key === 'Escape') {
-        event.preventDefault();
-        setOpen(false);
+    const buttons=topics.map(([t,en,it])=>{
+      const btn=makeButton(filters,'',()=>{active=active===t?'':t;update()});
+      const label=document.createElement('span');label.textContent=en;label.dataset.it=it;
+      btn.append(label,document.createElement('small'));return btn;
+    });
+    samples.forEach(q=>makeButton(examples,q,()=>{active='';input.value=q;update();input.focus()}));
+    const reset=makeButton(tools,'Reset',()=>{input.value='';active='';update();input.focus()});
+    reset.className='search-reset';reset.dataset.it='Azzera';
+    function update(){
+      const words=clean(input.value).split(' ').filter(x=>x.length>0);
+      const all=index.filter(r=>words.every(w=>r.main.includes(w)||r.extra.includes(w)))
+        .sort((a,b)=>words.filter(w=>b.main.includes(w)).length-words.filter(w=>a.main.includes(w)).length);
+      const select=t=>t?all.filter(r=>r.groups.includes(t)):all;
+      topics.forEach(([t],i)=>{
+        buttons[i].setAttribute('aria-pressed',String(t===active));
+        const count=select(t).length;
+        buttons[i].querySelector('small').textContent=count;
+        buttons[i].disabled=!!t&&t!==active&&!count;
+      });
+      const results=select(active);
+      reset.hidden=!active&&!input.value;
+      list.replaceChildren();
+      status.textContent=results.length ? results.length+translate(results.length===1?' work':' works',results.length===1?' lavoro':' lavori')+translate(' · Publications and Research',' · Pubblicazioni e Ricerca') : translate('No results. Try another term or reset the filters.','Nessun risultato. Prova un altro termine o azzera i filtri.');
+      for (const r of results) {
+        const li=document.createElement('li'), a=r.title.cloneNode(true);
+        a.removeAttribute('class');li.append(a);
+        const info=document.createElement('small');
+        info.textContent=[r.work.closest('.page').querySelector('h1').textContent,r.work.querySelector('.pub-meta')?.textContent||r.work.querySelector('.pub-authors')?.textContent].filter(Boolean).join(' · ');
+        li.append(info);
+        if(excerpts[r.slug]){
+          const tag=document.createElement('span');tag.className='search-tag';tag.textContent=excerpts[r.slug].id;li.prepend(tag);
+        }
+        list.append(li);
       }
+    }
+    function open(value,focus=true){
+      panel.hidden=!value;toggle.setAttribute('aria-expanded',String(value));if(value)update();
+      if(focus)(value?input:toggle).focus({preventScroll:true});
+    }
+    toggle.addEventListener('click',()=>open(panel.hidden));
+    input.addEventListener('input',update);close.addEventListener('click',()=>open(false));
+    panel.addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();open(false)}});
+    form.addEventListener('submit',e=>{e.preventDefault();list.querySelector('a')?.click()});
+    list.addEventListener('click',e=>{
+      if (!e.altKey && !e.shiftKey && !e.ctrlKey && !e.metaKey && e.target.closest('a')?.hash===location.hash) open(false,false);
     });
-    panel.querySelector('form').addEventListener('submit', event => {
-      event.preventDefault();
-      list.querySelector('a')?.click();
-    });
-    list.addEventListener('click', event => {
-      if (event.target.closest('a') && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) {
-        setOpen(false, false);
-      }
-    });
-    // Close before the router measures the next paper's position.
-    window.addEventListener('hashchange', () => setOpen(false, false));
+    window.addEventListener('hashchange',()=>open(false,false));
+    languageChanges.push(()=>{if(!panel.hidden)update()});
+
   }
 }
 initPaperSearch();
+
 
 // Native links create one history entry each and remain usable in new tabs.
 const researchSections = [
