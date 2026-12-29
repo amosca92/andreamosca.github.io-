@@ -495,6 +495,23 @@ main :is(h1,h2)[tabindex="-1"]:focus { outline: none; }
   font-style: normal;
 }
 
+.work-coverage {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: .05rem .72rem;
+  margin: .3rem 0 0;
+  font-size: .92rem;
+  line-height: 1.4;
+}
+.coverage-type {
+  font: .68rem/1.5 var(--mono);
+  letter-spacing: .05em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+.work-coverage a { font-weight: 500; }
+
 .paper-actions {
   display: flex;
   align-items: center;
